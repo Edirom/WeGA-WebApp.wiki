@@ -6,7 +6,7 @@ Additionally, you are encouraged to make use of the _Issues_ section and file yo
 
 ### TOC
 
-1. Installation
+1. [[Installation]]
 	1. Configuring eXist
 	2. Configuring Digilib
 2. Usage
