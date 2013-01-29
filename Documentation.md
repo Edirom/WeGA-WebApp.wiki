@@ -8,18 +8,18 @@ Currently the WeGA-WebApp is designed to run as the only web application within 
 
 **indexer**: _preserve-whitespace-mixed-content_ must be set to "yes":
 
-```
+```xml
 <indexer preserve-whitespace-mixed-content="yes"/>
 ```
 
 **transformer**: must use Saxon for XSLT 2.0 support. Follow instructions for [Upgrading eXist for XSLT 2.0 (Saxon)](http://atomic.exist-db.org/HowTo/XSLT2/XSLT2) and replace
 
-```
+```xml
 <transformer class="org.apache.xalan.processor.TransformerFactoryImpl" caching="yes"/>
 ```
 with 
 
-```
+```xml
 <transformer class="net.sf.saxon.TransformerFactoryImpl" caching="yes">
     <attribute name="http://saxon.sf.net/feature/version-warning" 
             value="false" type="boolean"/>
@@ -29,7 +29,7 @@ By the way, when your developing your XSLT Stylesheets you should set _caching_ 
 
 **modules**: activate _Cache_, _Compression_, _DateTime_, _HTTPClient_, _Image_ and _Math_ within `/xquery/builtin-modules`:
 
-```
+```xml
 <module uri="http://exist-db.org/xquery/cache" class="org.exist.xquery.modules.cache.CacheModule" />
 <module uri="http://exist-db.org/xquery/compression" class="org.exist.xquery.modules.compression.CompressionModule" />
 <module uri="http://exist-db.org/xquery/datetime"    class="org.exist.xquery.modules.datetime.DateTimeModule" />
@@ -42,7 +42,7 @@ By the way, when your developing your XSLT Stylesheets you should set _caching_ 
 
 add a mime type for GZIP:
 
-```
+```xml
 <mime-type name="application/gzip" type="binary">
     <description>GZIP archive</description>
     <extensions>.gz</extensions>
@@ -53,7 +53,7 @@ add a mime type for GZIP:
 
 Deactivate everything you don't need. A minimal configuration to run the WeGA-WebApp looks like:
 
-```
+```xml
 <configuration xmlns="http://exist.sourceforge.net/NS/exist">
 	<forward pattern="/xmlrpc" servlet="org.exist.xmlrpc.RpcServlet"/>
 	<forward pattern="/(rest|servlet)/" servlet="EXistServlet"/>
@@ -75,7 +75,7 @@ The location of the file depends: when running eXist as a service via the wrappe
 
 Add an appropriate logger for the WeGA-WebApp (and adapt the location of the log file):
 
-```
+```xml
 <appender name="wega.core" class="org.apache.log4j.RollingFileAppender">
     <param name="File" value="${exist.home}/webapp/WEB-INF/logs/wega.log"/>
     <param name="MaxFileSize" value="500KB"/>
