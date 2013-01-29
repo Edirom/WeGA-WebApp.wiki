@@ -1,8 +1,8 @@
-### Configuring eXist
+## Configuring eXist
 
 Currently the WeGA-WebApp is designed to run as the only web application within one eXist instance. Following files need to be modified:
 
-#### ${EXIST_HOME}/conf.xml
+### ${EXIST_HOME}/conf.xml
 
 **indexer**: _preserve-whitespace-mixed-content_ must be set to "yes":
 
@@ -36,7 +36,7 @@ By the way, when your developing your XSLT Stylesheets you should set _caching_ 
 <module uri="http://exist-db.org/xquery/math"        class="org.exist.xquery.modules.math.MathModule" />
 ```
 
-#### ${EXIST_HOME}/mime-types.xml
+### ${EXIST_HOME}/mime-types.xml
 
 add a mime type for GZIP:
 
@@ -47,7 +47,7 @@ add a mime type for GZIP:
 </mime-type>
 ```
 
-#### ${EXIST_HOME}/webapp/WEB-INF/controller-config.xml
+### ${EXIST_HOME}/webapp/WEB-INF/controller-config.xml
 
 Deactivate everything you don't need. A minimal configuration to run the WeGA-WebApp looks like:
 
@@ -63,11 +63,11 @@ Deactivate everything you don't need. A minimal configuration to run the WeGA-We
 
 Crucial are the _root_ directives that will redirect all requests to "/exist/" to the file system (so you can still access all adminstrative pages) but redirects everything else to our "webapp" collection in the database.
 
-#### ${EXIST_HOME}/webapp/WEB-INF/web.xml
+### ${EXIST_HOME}/webapp/WEB-INF/web.xml
 
 Again, deactivate everything you don't need. I especially recommend commenting out all betterform, SOAP and cocoon related stuff.
 
-#### log4j.xml
+### log4j.xml
 
 The location of the file depends: when running eXist as a service via the wrapper, the file `${EXIST_HOME}/tools/wrapper/conf/log4j.xml` should be modified. Otherwise, it's `${EXIST_HOME}/log4j.xml`.
 
@@ -89,4 +89,4 @@ Add an appropriate logger for the WeGA-WebApp (and adapt the location of the log
 </category>
 ```
 
-### Configuring Digilib
+## Configuring Digilib
