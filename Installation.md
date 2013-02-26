@@ -10,7 +10,7 @@ Currently the WeGA-WebApp is designed to run as the only web application within 
 <indexer preserve-whitespace-mixed-content="yes"/>
 ```
 
-**transformer**: must use Saxon for XSLT 2.0 support. Follow instructions for [Upgrading eXist for XSLT 2.0 (Saxon)](http://atomic.exist-db.org/HowTo/XSLT2/XSLT2) and replace
+**transformer**: must use Saxon for XSLT 2.0 support. eXist 1.4.3 already ships with Saxon-HE 9, you only have to replace
 
 ```xml
 <transformer class="org.apache.xalan.processor.TransformerFactoryImpl" caching="yes"/>
@@ -46,6 +46,12 @@ add a mime type for GZIP:
     <extensions>.gz</extensions>
 </mime-type>
 ```
+
+### ${EXIST_HOME}/tools/jetty/etc/jetty.xml (line 134)
+
+Replace ```<Arg>/exist</Arg>``` under ```<Call name="addWebApplication">``` with ```<Arg>/</Arg>```. 
+
+As mentioned before, our eXist web application is supposed to be the only application running within the Jetty server. This directive sets the Jetty  root context to our application. The next file (controller-config.xml) will deal with subsequent mappings.
 
 ### ${EXIST_HOME}/webapp/WEB-INF/controller-config.xml
 
