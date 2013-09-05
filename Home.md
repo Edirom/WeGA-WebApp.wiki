@@ -18,5 +18,4 @@ Additionally, you are encouraged to make use of the _Issues_ section and file yo
 		* subversionUsers.xml
 		* svnChangeHistory.xml
 3. [[Changelog]]
-	1. v1.1.8
 
