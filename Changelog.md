@@ -7,6 +7,8 @@ Additionally, we are now using the expath package xqjson instead of our own json
 
 Detailed changelog (in chronological order):
 
+* fixed collection predicate for diaries [aa97778](https://github.com/Edirom/WeGA-WebApp/commit/aa97778c66a0eda1278f846c64dd210d230feb58)
+* deactivated(?) full text index [2349526](https://github.com/Edirom/WeGA-WebApp/commit/2349526b42377881ca9b04010cbf8b48a239ea6b)
 * modified some log priorities [ec82023](https://github.com/Edirom/WeGA-WebApp/commit/ec8202388b36974d48b04c487313a7a15d8fc4e3)
 * changed sitemap compression from gzip to zip due to malfunction [d13de58](https://github.com/Edirom/WeGA-WebApp/commit/d13de58ec234dccf68103722d0c2010345b61b7d)
 * added controller rule for zipped sitemap [93ddd60](https://github.com/Edirom/WeGA-WebApp/commit/93ddd60306f70bc857d0adf8b294c22b801c57a6)
