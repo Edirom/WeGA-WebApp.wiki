@@ -1,6 +1,6 @@
 ## Configuring eXist
 
-Currently the WeGA-WebApp is designed to run as the only web application within one eXist instance. Following files need to be modified:
+Following files need to be modified:
 
 ### ${EXIST_HOME}/conf.xml
 
@@ -10,49 +10,14 @@ Currently the WeGA-WebApp is designed to run as the only web application within 
 <indexer preserve-whitespace-mixed-content="yes"/>
 ```
 
-**transformer**: must use Saxon for XSLT 2.0 support. eXist 2.1 already ships with Saxon-HE 9, you only might want to consider changing _caching_ to "yes" when developing your XSLT Stylesheets. Set it back to "yes" when moving to your production environment.
-
-```xml
-<transformer class="net.sf.saxon.TransformerFactoryImpl" caching="yes">
-    <attribute name="http://saxon.sf.net/feature/version-warning" 
-            value="false" type="boolean"/>
-</transformer>
-```
-
-**modules**: activate _Cache_, _Compression_, _DateTime_ and _Image_ within `/xquery/builtin-modules`:
-
-```xml
-<module uri="http://exist-db.org/xquery/cache" class="org.exist.xquery.modules.cache.CacheModule" />
-<module uri="http://exist-db.org/xquery/compression" class="org.exist.xquery.modules.compression.CompressionModule" />
-<module uri="http://exist-db.org/xquery/datetime"    class="org.exist.xquery.modules.datetime.DateTimeModule" />
-<module uri="http://exist-db.org/xquery/image" class="org.exist.xquery.modules.image.ImageModule" />
-```
-
 
 ### ${EXIST_HOME}/tools/jetty/etc/jetty.xml (line 134)
 
-Replace ```<Arg>/exist</Arg>``` under ```<Call name="addWebApplication">``` with ```<Arg>/</Arg>```. 
-
-As mentioned before, our eXist web application is supposed to be the only application running within the Jetty server. This directive sets the Jetty root context to our application. The next file (controller-config.xml) will deal with subsequent mappings.
+Set the http(s) port. For security reasons (on a production system), you can restrict the Jetty server to listen to localhost only (if proxied behind apache, e.g.)
 
 ### ${EXIST_HOME}/webapp/WEB-INF/controller-config.xml
 
-Deactivate everything you don't need. A minimal configuration to run the WeGA-WebApp looks like:
-
-```xml
-<configuration xmlns="http://exist.sourceforge.net/NS/exist">
-	<forward pattern="/xmlrpc" servlet="org.exist.xmlrpc.RpcServlet"/>
-	<forward pattern="/(rest|servlet)/" servlet="EXistServlet"/>
-	<root pattern="/apps/*" path="xmldb:exist:///db/apps"/>
-    <root pattern="/exist/*" path="/"/>
-    <root pattern="/*" path="xmldb:exist:///db/webapp"/>
-	<forward pattern=".*\.(xql|xqy|xquery)$" servlet="XQueryServlet"/>
-</configuration>
-```
-
-* root pattern `/apps/*` will redirect all requests to the database collection "/db/apps" so you can call other apps, especially dashboard and eXide (disable for production use)
-* root pattern `/exist/*` will redirect all requests to "/exist/" to the file system (so you can still access the admin pages – disable for production use) 
-* everything else will be redirected to our "webapp" collection in the database. 
+Deactivate everything you don't need. 
 
 ### ${EXIST_HOME}/webapp/WEB-INF/web.xml
 

@@ -12,10 +12,8 @@ Additionally, you are encouraged to make use of the _Issues_ section and file yo
 2. Usage
 	1. Prerequisites
 	2. Config files
-		* wegaOptions.xml
+		* options.xml
 		* facets.xml
 		* menus.xml
-		* subversionUsers.xml
-		* svnChangeHistory.xml
 3. [[Changelog]]
 
