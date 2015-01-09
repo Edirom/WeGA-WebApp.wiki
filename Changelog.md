@@ -1,3 +1,28 @@
+## v1.3.0
+
+* added method to infer biblio type from biblStruct [bc8ef34](https://github.com/Edirom/WeGA-WebApp/commit/bc8ef3432c98d8784156ee2899a1bd20ac9e48ab)
+* adding space before inline closers [50de3e5](https://github.com/Edirom/WeGA-WebApp/commit/50de3e553f48b2bff81e902538210d1aabcf10d6)
+* added support for highlighting in titles [6529150](https://github.com/Edirom/WeGA-WebApp/commit/65291507910d70b04e638408316e7ec9ae7d9760)
+* updated to Bravura 1.02 [98bcc93](https://github.com/Edirom/WeGA-WebApp/commit/98bcc93c986fa8a70d72b952a48c7a2e5c9ee8c3)
+* updates and fixes to the display of diary records [f83a4d6](https://github.com/Edirom/WeGA-WebApp/commit/f83a4d674b0e2347ff9328da17f9ea2403e70a28)
+* made the news footer optional [74c5575](https://github.com/Edirom/WeGA-WebApp/commit/74c55751bcd1020478ebf7ff1486f8aa143ec4e5)
+* fixed display of biblStructs without author [eed723c](https://github.com/Edirom/WeGA-WebApp/commit/eed723c72b75c8458dd48e2568738115d07ab206)
+* fixed display of biblStruct within witness [435877e](https://github.com/Edirom/WeGA-WebApp/commit/435877e8cdae4cb3f271a9c9ce636d1de68f4a02)
+* updated path to eXist-db badge [5eeae20](https://github.com/Edirom/WeGA-WebApp/commit/5eeae2024ef2e2a2cd430394423c2b7f4f27d781)
+* fixed sorting of writings [a03a93d](https://github.com/Edirom/WeGA-WebApp/commit/a03a93d1ed07376a5f981f8d3d38503a8b2f3ee3)
+* added support for text alignment in datelines [f6b1fd6](https://github.com/Edirom/WeGA-WebApp/commit/f6b1fd637a5d07c3294edf49508101ba7ba4ef16)
+* added [codesharing](http://codesharing.sourceforge.net) link to dev box [77504b9](https://github.com/Edirom/WeGA-WebApp/commit/77504b9dd0059c5862254dfc3681ec4dd2ad2605)
+* added svn commit status to dev box [6922414](https://github.com/Edirom/WeGA-WebApp/commit/692241454b8b1525208cb413e86c315de0f2fbbd)
+* some streamlining of tei:figure transformations [b204891](https://github.com/Edirom/WeGA-WebApp/commit/b204891da39f30afd15f11682b54a4daff900525)
+* added xsl template for tei:quote [279b8da](https://github.com/Edirom/WeGA-WebApp/commit/279b8dae08ea7dd945b3f221af6328f0eaa79394)
+* now creating png images per default [e785d30](https://github.com/Edirom/WeGA-WebApp/commit/e785d300c42d33ae276af207c02976178cfa18e3)
+* renaming of classes [6898403](https://github.com/Edirom/WeGA-WebApp/commit/6898403fa852fa7d17078c0918c8370f40cef258)
+* some tweaks to the display of lists [64a1e67](https://github.com/Edirom/WeGA-WebApp/commit/64a1e670e0bdb61e2a35e5b4df5ac0b30667dfe7)
+* added template for tei:q [09a5fa4](https://github.com/Edirom/WeGA-WebApp/commit/09a5fa41063e2ce5279e528b4ed853718d887749)
+* fix for multiple senders/addressees [8170e0c](https://github.com/Edirom/WeGA-WebApp/commit/8170e0c600fb63fe586bf57e5cb27e3712e785a7)
+* fixed duplicate display of currency symbols [e3d6e03](https://github.com/Edirom/WeGA-WebApp/commit/e3d6e03f2b81dc7dfe8bdb651355422a2d117617)
+
+
 ## v1.2.1
 
 Version 1.2.1 is a hot fix release for the current 1.2 version which fixes a severe memory issue. 
