@@ -1,3 +1,23 @@
+## v1.4.0
+
+* added special rule for displaying textual source of writings [8d7405b](https://github.com/Edirom/WeGA-WebApp/commit/8d7405b5cda589bb0a419782d564add157cccfba)
+* prevent extra spaces before/after tei:workNames [850db43](https://github.com/Edirom/WeGA-WebApp/commit/850db43fa528aa47450561616bc9ad6e525e5661)
+* updated to SMuFL 1.18 [997064a](https://github.com/Edirom/WeGA-WebApp/commit/997064a284aa73a61028129706296a2b6eb9c3cc)
+* created fallback for notatedMusic without graphic [8aab21d](https://github.com/Edirom/WeGA-WebApp/commit/8aab21d5c8a05ad657a9b2a45c6d05c3596d1a19)
+* suppress addition of class (and a help pointer) for unknown works [a730017](https://github.com/Edirom/WeGA-WebApp/commit/a730017eef6d2df609a5448ea5b4028e1448ce68)
+* added display of sic! [6d5c503](https://github.com/Edirom/WeGA-WebApp/commit/6d5c503ec1b6aabbadb7ce4acd606da2604aef63)
+* fixed display of tei:biblStruct within tei:additional of the source description [f273438](https://github.com/Edirom/WeGA-WebApp/commit/f27343831413582b95893d9de8ff57649f0e8a99)
+* hardcoded values for diary editorial [ac71c75](https://github.com/Edirom/WeGA-WebApp/commit/ac71c75fa7c254deae45780ee8a5bd93da242265)
+* suppressed display of GND ID for work previews, closes #42 [3756feb](https://github.com/Edirom/WeGA-WebApp/commit/3756feba2dc1a9b9940a952b9e2d910e4d00046a)
+* changed display of not-available prosopographic data, closes #34 [05c8ea7](https://github.com/Edirom/WeGA-WebApp/commit/05c8ea73bfa44e4b60f0f91da261d1024b629eb7)
+* added editorialGuidelinesMusic to navigation and changed wording, closes #35 [4c9c782](https://github.com/Edirom/WeGA-WebApp/commit/4c9c7827046b52e903c15de2998ccdc0912c901c)
+* fix for change on dnb site, #41 [10fde3e](https://github.com/Edirom/WeGA-WebApp/commit/10fde3eafb32a380e41622dbd4db5e7018df0e16)
+* adjustments for Wikipedias move to HTTPS only [3743ec7](https://github.com/Edirom/WeGA-WebApp/commit/3743ec790b16a1b5d35ad687d95ebb3200eaac15)
+* preserve space for tei:note [560dded](https://github.com/Edirom/WeGA-WebApp/commit/560dded41dd46bbec0bd61bc56d1113390d80c25)
+* prepared for switching person IDs to hexadecimal [e374199](https://github.com/Edirom/WeGA-WebApp/commit/e374199d3ee495d95ebe25f450f5166c8c4762ba)
+* new template for tei:notatedMusic [e6c4a13](https://github.com/Edirom/WeGA-WebApp/commit/e6c4a1347a7ddcd510d8b244d0da0ab0a9844fd9)
+
+
 ## v1.3.0
 
 * added method to infer biblio type from biblStruct [bc8ef34](https://github.com/Edirom/WeGA-WebApp/commit/bc8ef3432c98d8784156ee2899a1bd20ac9e48ab)
