@@ -1,3 +1,51 @@
+## v2.0.0
+
+Version 2.0 is a complete redesign, published for the 5th anniversary of the WeGA-WebApp.
+
+Main features:
+
+* responsive design
+* HTML templating
+* Content Negotiation
+* API (first steps)
+* back links at person pages
+* changed to [Leaflet](http://leafletjs.com) and [IIIF](http://iiif.io) for display of facsimiles
+
+More changes:
+
+* finished implementing greedy nav (for now), closes #65 [7bcf5fc](https://github.com/Edirom/WeGA-WebApp/commit/7bcf5fccbf3f81d68be3047bb8bdcccd1fdd55cf)
+* make image credits available on hover, closes #52 [7973363](https://github.com/Edirom/WeGA-WebApp/commit/7973363f3929c0e29703e0feac0ac14fce05262d)
+* updated CMI output, closes #44 [e61b45e](https://github.com/Edirom/WeGA-WebApp/commit/e61b45e33a7b5c7c3d0d5efd5be3035b604c6071)
+* updated license information in HTML metadata, closes #107 [cfc92ca](https://github.com/Edirom/WeGA-WebApp/commit/cfc92ca5eb2babc84729270d560ce17f41f6e8e9)
+* adjustments for new correspDesc [421ae01](https://github.com/Edirom/WeGA-WebApp/commit/421ae01b968cf3305d321fe80feedbbc4743c2a0)
+* added information for revealed letters to summary, closes #102 [c2031aa](https://github.com/Edirom/WeGA-WebApp/commit/c2031aacc7a4c39345b3704428d7d21245d5cd0d)
+* added piwik tracking code and opt-out [2792dc9](https://github.com/Edirom/WeGA-WebApp/commit/2792dc9260c7901aaf195a2cbbdb5ab69ed9a9fd)
+* added yuicompress minification of css and js [8473506](https://github.com/Edirom/WeGA-WebApp/commit/84735063529ed4954dbe08bd1a55dc0f046e7ca0)
+* added new page API documentation [5bab2d9](https://github.com/Edirom/WeGA-WebApp/commit/5bab2d9dc1eaf125fb1c7270f7fcda704d677aff)
+* added XML download of files, closes #80 [33c17f8](https://github.com/Edirom/WeGA-WebApp/commit/33c17f8a417e6126c19481e088afb9d1432904c8)
+* changed media type to application/tei+xml for TEI files, closes #32 [3f395bb](https://github.com/Edirom/WeGA-WebApp/commit/3f395bb8301f82deb16260450ffa2b30827675c0)
+* added date picker to the list of diary entries, #78 [761ab93](https://github.com/Edirom/WeGA-WebApp/commit/761ab93d8ed0b6cee4f3bd568cb8671296edbda9)
+* adding HTTP headers ETag and Cache-Control [8c04e06](https://github.com/Edirom/WeGA-WebApp/commit/8c04e06ce03ab467e23c9082d13f66d4775af4ee)
+* changed from BravuraText to Bravura [70dd0fc](https://github.com/Edirom/WeGA-WebApp/commit/70dd0fc8e604bc26dfd4e15e21c363b7e12d7194)
+* grouped apparatus entries [beab856](https://github.com/Edirom/WeGA-WebApp/commit/beab85669aba36ac5481f85386db7eeab4ab4d2b)
+* added link to Bach digital, closes #24 [21fb39e](https://github.com/Edirom/WeGA-WebApp/commit/21fb39ea6ce46fd689436489886fc0a47650b327)
+* sorting beacon links for display [8251013](https://github.com/Edirom/WeGA-WebApp/commit/82510139dc7982788a17e0cd0ef353b21e7fe190)
+* removed dependency on xqjson [eb75579](https://github.com/Edirom/WeGA-WebApp/commit/eb75579187645b6a6a56b5543d5dccd3517a845a)
+* fixed display of diary places [fc865fa](https://github.com/Edirom/WeGA-WebApp/commit/fc865fa76cfcafaea2ac03c0837d0f54182fd83a)
+* added display of tei:creation and renamed some XSLs; closes #60 [f2d19cd](https://github.com/Edirom/WeGA-WebApp/commit/f2d19cdee8a52cabfd1de0d5ae7374aba6324110)
+* added processing of note/@type=editorial (#61) [a259e33](https://github.com/Edirom/WeGA-WebApp/commit/a259e33c5d4b25b5ca359dcde35f300f72cc90bf)
+* fixed display of postscripts, closes #31 [47faf7a](https://github.com/Edirom/WeGA-WebApp/commit/47faf7ab9c93aeedc4802d501d55ccbb0d1fd304)
+* fixed display of tei:note block level children, closes #27 [66441bc](https://github.com/Edirom/WeGA-WebApp/commit/66441bc9fcb77c086f95d5120c4731b874ccc940)
+* polished the display of text sources [b619a2b](https://github.com/Edirom/WeGA-WebApp/commit/b619a2b76d28fd9e0f1bc2048abeb158fec509cd)
+* added telephone links [60088d6](https://github.com/Edirom/WeGA-WebApp/commit/60088d62ee99d018e025e1afdaa1337a28845279)
+* made lease duration of cache adjustable [111ba27](https://github.com/Edirom/WeGA-WebApp/commit/111ba27cfd634a75a01026d00afa034390252a3c)
+* added Tripota images to iconography [de258f7](https://github.com/Edirom/WeGA-WebApp/commit/de258f7e89d88696700415da92cd20e240b0d024)
+* added biblio objects to backlinks [83d45b7](https://github.com/Edirom/WeGA-WebApp/commit/83d45b754c4a25d4f3f7660bf538015897a382fc)
+* added images from portraitindex.de [d0bd037](https://github.com/Edirom/WeGA-WebApp/commit/d0bd0376d7adb49e7e2d966c8b9d1bb8c17b91d2)
+* moved functions out and added wega:doc() as a new wrapper for doc() [a4e2e6e](https://github.com/Edirom/WeGA-WebApp/commit/a4e2e6e0d3a4b8e37de02c294bc0d52bcae4b5b0)
+* updated to SMuFL and Bravura 1.18 [5d435f6](https://github.com/Edirom/WeGA-WebApp/commit/5d435f6afee935d0ab5d58d758b49a1e4081d84d)
+
+
 ## v1.4.0
 
 * added special rule for displaying textual source of writings [8d7405b](https://github.com/Edirom/WeGA-WebApp/commit/8d7405b5cda589bb0a419782d564add157cccfba)
