@@ -1,3 +1,31 @@
+## v3.0.1
+
+Bug fix release
+
+* fixed a newly introduced error in the attribute name [f5871fa](https://github.com/Edirom/WeGA-WebApp/commit/f5871fa352b3be77b0ccd2e50232fd7ee136c0d3)
+* updates to page break titles [28d2dca](https://github.com/Edirom/WeGA-WebApp/commit/28d2dcabc49a04a7fa4f85b53a37f81e4f63be06)
+* reading API base from Swagger config [789747c](https://github.com/Edirom/WeGA-WebApp/commit/789747cfac6b584548e92ca82be37820519a2f88)
+* some prose additions to page breaks [f37ff64](https://github.com/Edirom/WeGA-WebApp/commit/f37ff64363ddbc43338b85f925cce37782593bd0)
+* added Prague to whitelist [e8d61e7](https://github.com/Edirom/WeGA-WebApp/commit/e8d61e7a593702d8491b15da22c36e920984f0f0)
+* added tei:note to xsl:preserve-space (once more) [7a18e64](https://github.com/Edirom/WeGA-WebApp/commit/7a18e646a2abf7d076e06771b491912bebcf036b)
+* only set data-url attribute when there is a facsimile [0c6b631](https://github.com/Edirom/WeGA-WebApp/commit/0c6b631d4507057d253a317d933f17944b8a56f9)
+* more verbose output for page and column breaks [3cbbb21](https://github.com/Edirom/WeGA-WebApp/commit/3cbbb2112e096096ce933c23f47365791fe5f199)
+* more responsiveness for images [7354c4d](https://github.com/Edirom/WeGA-WebApp/commit/7354c4df8de3dd265fc044cff1c14f5a15ea8516)
+* adding organizations to sidebar filters, fixes #167 [2f10b46](https://github.com/Edirom/WeGA-WebApp/commit/2f10b460e298beee6739f95d882bb57d0a14b737)
+* hide docType filter on index page, closes #143 [93acb77](https://github.com/Edirom/WeGA-WebApp/commit/93acb7778f7d84b155b21a54a9af9b020829aff2)
+* fixes for processing of tei:rs, closes #162 [62c873e](https://github.com/Edirom/WeGA-WebApp/commit/62c873eada38b9c06546597d0e792e3bd2a18ec8)
+* fixes for processing of settlements, closes #163 [d8e0046](https://github.com/Edirom/WeGA-WebApp/commit/d8e0046a28327559b7e545e237d09dae6ddad632)
+* making the heading level for footnotes section dynamic [0119945](https://github.com/Edirom/WeGA-WebApp/commit/0119945626365a4f78d5f546df2137fcaf6c7552)
+* added language parameter to facets, fixes #165 [4827679](https://github.com/Edirom/WeGA-WebApp/commit/4827679a30351481b71c1eede987767c41a828da)
+* changing from `biblScope/@type` to `@unit` [9c5b3d0](https://github.com/Edirom/WeGA-WebApp/commit/9c5b3d018e46b8bb3769ad90b937211f1131aa2a)
+* added processing of wega-prefixed URLs [f0cc143](https://github.com/Edirom/WeGA-WebApp/commit/f0cc1433fbbbf4fce6df23e68570079a2b9d621c)
+* preserving space for quote elements in transformations [a70305e](https://github.com/Edirom/WeGA-WebApp/commit/a70305eb79eca429be41f482476dea7248edb963)
+* add fffi-db alias [49dfd7f](https://github.com/Edirom/WeGA-WebApp/commit/49dfd7f30522781fdd74169eedb6995ec68fb269)
+* reducing file size of the xar package [0f7a346](https://github.com/Edirom/WeGA-WebApp/commit/0f7a3460f4debba7e4175cb89139bf278581fcad)
+* fix for duplicate wikipedia entries in PND beacon [c2594e6](https://github.com/Edirom/WeGA-WebApp/commit/c2594e697b7eb9ec172806e850f36a2c166ed99a)
+* added HTML title and description for error page [620b87d](https://github.com/Edirom/WeGA-WebApp/commit/620b87dc8e2b2e51c57302e9869c64e65b461c24)
+
+
 ## v3.0.0
 
 Main features:
