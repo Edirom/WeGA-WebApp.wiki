@@ -1,3 +1,56 @@
+## v3.1.0
+
+Main features:
+
+* reworked popover-previews: we integrated a carousel into the bootstrap popovers so now we can have multiple previews in one popover; see e.g. "Liebichs" in [https://weber-gesamtausgabe.de/en/A062301](https://weber-gesamtausgabe.de/en/A062301)
+* diacritic-insensitive search: we changed to the lucene NoDiacriticsStandardAnalyzer (see [Filtering accents from Lucene index in eXist 2.0](http://exist.2174344.n4.nabble.com/Filtering-accents-from-Lucene-index-in-eXist-2-0-td4659845.html#a4660022)) and added extra mappings for historic orthography, e.g. "Carl/Karl" or "Feyer/Feier" 
+* added selection of entries per page for list views ([issue #37](https://github.com/Edirom/WeGA-WebApp/issues/37)) 
+* added a line wrap toggle for XML previews ([issue #171](https://github.com/Edirom/WeGA-WebApp/issues/171)) 
+* adding version information to downloaded files 
+
+More changes:
+
+* added display of `tei:creation` on documents [6d9f316](https://github.com/Edirom/WeGA-WebApp/commit/6d9f3162f143047d852aa1c6cbdcb54f784996e9)
+* new docTypes for the API [957d590](https://github.com/Edirom/WeGA-WebApp/commit/957d590222b490c43f1c2b534ed9f2d5da2eadab)
+* improved the DNB tab [da269f7](https://github.com/Edirom/WeGA-WebApp/commit/da269f710c933838d99ad93c4dadb4cac6201833)
+* added new category "concert_announcements" to writings class [a871f89](https://github.com/Edirom/WeGA-WebApp/commit/a871f893c9b550e8c072b310b2a257368d4c8247)
+* added docTypeSubClass facet to writings listView [bb30813](https://github.com/Edirom/WeGA-WebApp/commit/bb308139b3ae4f1f3403e4f54de0ef8a9534da12)
+* Adding author information to documents preview [ea1c281](https://github.com/Edirom/WeGA-WebApp/commit/ea1c2817afdbbe98617628f795e700b7fa383a2c)
+* changed to chronological ordering for documents. closes #191 [312f6f7](https://github.com/Edirom/WeGA-WebApp/commit/312f6f7768ca5ed820fec891e7e3eafa50919c76)
+* added shortcuts to documents to navigation and frontpage [a224f31](https://github.com/Edirom/WeGA-WebApp/commit/a224f31ff992bafd68ad63791afc8b2ec9fea51f)
+* added HTTP header for Connection=Close to the eXist native httpclient [c35989c](https://github.com/Edirom/WeGA-WebApp/commit/c35989c0d6824321de68d3536899e4b5e120deb4)
+* added a set-option() function, #187 [be06f80](https://github.com/Edirom/WeGA-WebApp/commit/be06f801fcaacfc0e8a3730f8f2bf1ebcf7c17fc)
+* fix for scrambled person tabs display, closes #159 [ffff477](https://github.com/Edirom/WeGA-WebApp/commit/ffff477dd3f99d91ac48d99bce55437ce470c43f)
+* make the first tab "wegaText" active by default [74fa6e4](https://github.com/Edirom/WeGA-WebApp/commit/74fa6e455fd059fb649f84b152dbd103b16ccf72)
+* added filter facet for document type and status, closes #182 [74384c0](https://github.com/Edirom/WeGA-WebApp/commit/74384c02ff3699549e545fd4074844bc2c48c5e8)
+* text alignment of dateline should be inherited from closer [ee6c0d2](https://github.com/Edirom/WeGA-WebApp/commit/ee6c0d25dc6d8564628d87e4cffa43b152619802)
+* searching `var` for backlinks, closes #180 [3f6aeb7](https://github.com/Edirom/WeGA-WebApp/commit/3f6aeb7e9755668b70471f3f0eab614b1b766323)
+* adding var to searched docTypes, closes #166 [9a89b2a](https://github.com/Edirom/WeGA-WebApp/commit/9a89b2af2b3865473d633dbf70d72ce074ceb455)
+* more robustness for REST requests when working without sessions [42b2b5e](https://github.com/Edirom/WeGA-WebApp/commit/42b2b5e3818fecb607f73146b328fd6f563f3b51)
+* fixed URL translations [86aac20](https://github.com/Edirom/WeGA-WebApp/commit/86aac20430466630c33ab5f131ff869f97209945)
+* better processing of `tei:bibl` in source descriptions [43472fe](https://github.com/Edirom/WeGA-WebApp/commit/43472fe30c27498ccf5e696b2466e1f59254f25f)
+* some styling fixes for portraits, closes #158 [38e5ef2](https://github.com/Edirom/WeGA-WebApp/commit/38e5ef2189b253a25da1da6c22d87e41f6999c38)
+* display notes for biblStructs in source descriptions, closes #11 [6f84c95](https://github.com/Edirom/WeGA-WebApp/commit/6f84c9575aa8e2339a23a806fe1731cfca80d620)
+* language of datePicker widget now picks up the app language, closes #99 [7d6efc3](https://github.com/Edirom/WeGA-WebApp/commit/7d6efc38364511c19a5839633c7c7334cd7fedae)
+* processing `@cert` on forenames, closes #29 [dc4b34f](https://github.com/Edirom/WeGA-WebApp/commit/dc4b34fcf0fb9f2804fc9327a9ce4ec9832069e9)
+* exclude abbreviated forenames from facets [ed1e683](https://github.com/Edirom/WeGA-WebApp/commit/ed1e68359057690e36af87693172f9a0e7fc07bc)
+* updated writings creation/filter [9ebe1a1](https://github.com/Edirom/WeGA-WebApp/commit/9ebe1a14f158e7c7acddb0eef84697fa6755e33b)
+* moving notes of type=textConst to section "Text Constitution" [0d53fe7](https://github.com/Edirom/WeGA-WebApp/commit/0d53fe7af785ef7e8c201438618d49c13db133f3)
+* fixed some styling issues and added display of jubilees on start page, closes #46 [b546023](https://github.com/Edirom/WeGA-WebApp/commit/b546023136fda6d83444016deb761cf56123660f)
+* merging thematic commentaries with regular notes [9673c0f](https://github.com/Edirom/WeGA-WebApp/commit/9673c0f33ce270d168efd926577ec93a13e266ca)
+* new surnames and forenames filter for persons, closes #144 [e6db1ca](https://github.com/Edirom/WeGA-WebApp/commit/e6db1caa61f21f441331aa0718c4d0b9dbf45219)
+* some updates and fixes to Wikipedia pages, closes #19 [170c3d6](https://github.com/Edirom/WeGA-WebApp/commit/170c3d6e14d717cc160bb0a6c5843db181d49648)
+* fixed numbering of sections, closes #168 [24bc303](https://github.com/Edirom/WeGA-WebApp/commit/24bc30348ebbc926cf6aad20727c5b9cbdfa8f30)
+* added function wega-util:strip-diacritics() [264883a](https://github.com/Edirom/WeGA-WebApp/commit/264883a91796d5a9a42c045d0033236351bf71e1)
+* fixed sorting of persons and personsPlus collection [9c76bd4](https://github.com/Edirom/WeGA-WebApp/commit/9c76bd47ef11f2d667b8d8d25fb72983ab0e9af8)
+* fixed some issues with display of birth and death [191c9ad](https://github.com/Edirom/WeGA-WebApp/commit/191c9ad15c61a17b4edb5ab1e838b264f5942240)
+* suppressing list of persons and works for unapproved diary years, fixes #173 [a5e1094](https://github.com/Edirom/WeGA-WebApp/commit/a5e1094bda38014d0efdb7299fec939059e31501)
+* suppressed portraits only effect Wikipedia images, fixes #161 [223eaca](https://github.com/Edirom/WeGA-WebApp/commit/223eaca958c6df56f1134fdd09cdda392291ba08)
+* Display original search string, fixes #172 [d40146a](https://github.com/Edirom/WeGA-WebApp/commit/d40146af33fa43232c1c5bf0df7fa1b34a1fabad)
+* fixed usage of map wildcard lookups [b65682c](https://github.com/Edirom/WeGA-WebApp/commit/b65682ccffbcba54b1e8c623028675c3709088d0)
+
+
+
 ## v3.0.1
 
 Bug fix release
