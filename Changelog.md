@@ -1,3 +1,65 @@
+## v3.2.0
+
+Main features:
+
+* added places single and list view
+* added more export formats: now supporting tei_all, tei_simplePrint, and plain text
+* added related documents to the context box ([#208](https://github.com/Edirom/WeGA-WebApp/issues/208))
+* moved various functions to the new [`WeGA-WebApp-lib` project](https://github.com/Edirom/WeGA-WebApp-lib). 
+    This is an attempt to make these functions reusable by other projects 
+* modified post-install trigger to set WeGA-WebApp preferences depending on environment variables
+
+More changes:
+
+* small fixes for grabbing resources by VIAF ID [13472ffd](https://github.com/Edirom/WeGA-WebApp/commit/13472ffd104eb35f9591e25fa5649a2b05cbf328)
+* added filter function for var documents [7a0eba59](https://github.com/Edirom/WeGA-WebApp/commit/7a0eba595f29176b1ca93bb3aa07868591625f0d)
+* added regression test for places [64e5da9d](https://github.com/Edirom/WeGA-WebApp/commit/64e5da9d8b7a8af3235e7f58f451fb3de5eb23e1)
+* display damages and supplied within measures, closes #155 [6e9b6ab8](https://github.com/Edirom/WeGA-WebApp/commit/6e9b6ab81279a976e1b8866422052c118e684117)
+* fixed breadcrumb for authors without key, closes #178 [ad2ec16c](https://github.com/Edirom/WeGA-WebApp/commit/ad2ec16c306aa7b9ab2cf9214b28949304f41bc9)
+* fixed generation of duplicate ids [ed277dcd](https://github.com/Edirom/WeGA-WebApp/commit/ed277dcdd8d35ed2637725e0f74126609b5b4617)
+* special treatment for `tei:p` in context of `tei:lg` [ee5e61b1](https://github.com/Edirom/WeGA-WebApp/commit/ee5e61b1c4bac93f151318e70f4d187c6c12a09d)
+* special treatment for `tei:p` in context of `tei:rdg` [1ffda051](https://github.com/Edirom/WeGA-WebApp/commit/1ffda05159c336d0a30ee5d15b78835905d9307b)
+* try to avoid overflowing lines, fixes #205 [eda20c27](https://github.com/Edirom/WeGA-WebApp/commit/eda20c27fcfdf5774b555251062bd0e03a8b3e40)
+* adding display of volume no. for monographs, closes #210 [31d437ef](https://github.com/Edirom/WeGA-WebApp/commit/31d437ef5841b27d8abcf5847022fdd35ff60fd1)
+* forcing journalTitles to be rendered in italics [901e4b4f](https://github.com/Edirom/WeGA-WebApp/commit/901e4b4f871bc7a312e809a20cc6daa6acee67fe)
+* fixed an issue with duplicated results and consolidated filter-by-date function [9f5b6ae8](https://github.com/Edirom/WeGA-WebApp/commit/9f5b6ae845a53a79f9b6ba757cdd0a12926f42c9)
+* added processing of unit=leaf in bibliographic references [ad7c0863](https://github.com/Edirom/WeGA-WebApp/commit/ad7c0863e6eab09f91ff2d0d25b60f16cab61dd6)
+* setting WebApp options by reading env variables during installation, closes #187 [0cc0342c](https://github.com/Edirom/WeGA-WebApp/commit/0cc0342c498071fb4dcf89c1b0262326bea39ffb)
+* removing restxq trigger on installation [cc57a67a](https://github.com/Edirom/WeGA-WebApp/commit/cc57a67a62873c657ac967a2cd9dc55a6b02509b)
+* reordered external resources on person page, closes #211 [af9fa658](https://github.com/Edirom/WeGA-WebApp/commit/af9fa658f3bc565e0a7a21d7e0e88ec42fa67b0b)
+* added related (letter) items in context box #208 [6b9aa06d](https://github.com/Edirom/WeGA-WebApp/commit/6b9aa06d5ea7a08ceb285b6c7021508a836cde0e)
+* moved the caching of the collections to the shared library module [fbcb0cfc](https://github.com/Edirom/WeGA-WebApp/commit/fbcb0cfc232112343d44ba47142a1f8ec39281d2)
+* moved `core:order-by-cert()` to the shared module [ab09294e](https://github.com/Edirom/WeGA-WebApp/commit/ab09294efadc2799f18bd86c2c8983e1a27b4eaf)
+* added a modal for download options #149 [29b5902e](https://github.com/Edirom/WeGA-WebApp/commit/29b5902e691232c0b440a7564525fc78e78456ef)
+* fixed a bug with multiple sameAs relations pointing at the GND [8db377cb](https://github.com/Edirom/WeGA-WebApp/commit/8db377cb0b38457e97110dd4933ebb0a3c4be09e)
+* removed core:change-namespace() in favour of functx:change-element-ns-deep() [f663b36a](https://github.com/Edirom/WeGA-WebApp/commit/f663b36abdeb716ec1d1f74c5837c52455274e85)
+* deleting modules that have been moved to WeGA-WebApp-lib [83c2cb0e](https://github.com/Edirom/WeGA-WebApp/commit/83c2cb0e25ca66ebe93e1b8886649d491e01f7eb)
+* moved some functions to new WeGA-WebApp-lib [f85068fa](https://github.com/Edirom/WeGA-WebApp/commit/f85068fae7c537bf3da04068ad58e8e0e06a52be)
+* adjustments for new keys on settlement [d89882c2](https://github.com/Edirom/WeGA-WebApp/commit/d89882c2bc3b060c008a7385a134ae94ee98778b)
+* included xsl and xml files from the lib folder [cc243726](https://github.com/Edirom/WeGA-WebApp/commit/cc2437262bda5ec27ba29c24b1264481a94c1316)
+* manual entries in `tei:correspContext` now override computed, closes #199 [6b1d13ce](https://github.com/Edirom/WeGA-WebApp/commit/6b1d13ce7fc69c3bbc689416bfe4e75b0e3fd09e)
+* improved display of original footnotes, closes #156 [e53e2f5f](https://github.com/Edirom/WeGA-WebApp/commit/e53e2f5fa3fe959c4e1b19b82580ab134960a56b)
+* updated XSL transformation to current deutsche-biographie HTML [768ada05](https://github.com/Edirom/WeGA-WebApp/commit/768ada056b1304d8489ed07805a923d0f6958242)
+* added day of week to constructed letter heads [787d923c](https://github.com/Edirom/WeGA-WebApp/commit/787d923c997de17ff898e0940b7cec4cd5d3cfff)
+* moved date range search into `wdt` module (step 2) [65e46af5](https://github.com/Edirom/WeGA-WebApp/commit/65e46af5afc012e70146b7e214abe571729e88e3)
+* providing filter for date range in api (step 1) [292ead5f](https://github.com/Edirom/WeGA-WebApp/commit/292ead5fe107e01d8ee534feafc7aea58d5b400e)
+* reworked various functions to remove dependencies for module `date` [e73f80fc](https://github.com/Edirom/WeGA-WebApp/commit/e73f80fcf08131b8960b513114a6d1fba1b78de6)
+* added `tei:ab/@where` to backlinks [0cb57ee9](https://github.com/Edirom/WeGA-WebApp/commit/0cb57ee96123ca7ea6a70fd58b8e88ed7f092dfd)
+* only process child elements (no other (whitespace) nodes) of `tei:subst` when outputting plain text [a9925f64](https://github.com/Edirom/WeGA-WebApp/commit/a9925f644a5f8d1443c71ab4f3fc7fa3649521f9)
+* adding Julian date information, closes #185 [9ee0931c](https://github.com/Edirom/WeGA-WebApp/commit/9ee0931c97cb886327df6698059819eb0ab7f31a)
+* adding a facet for revealed letters, closes #177 [5f31f2dd](https://github.com/Edirom/WeGA-WebApp/commit/5f31f2dd919501353380a95ba376434ab0af506b)
+* transforming nested markup in portrait captions, e.g. tei:ref in A001018 [ad00d0ee](https://github.com/Edirom/WeGA-WebApp/commit/ad00d0ee9f4321ebde45c95e2429bd730ed550a0)
+* clean up and new TOC for wikipedia [2604da37](https://github.com/Edirom/WeGA-WebApp/commit/2604da375a0dd69138d76dba7f1977a4e44c9eb2)
+* added works to backlinks, closes #198 [aab3ed53](https://github.com/Edirom/WeGA-WebApp/commit/aab3ed53e66196e359477bb805143c14a9e0b7e5)
+* added support for `tei:msFrag` and `tei:altIdentifier` [7a40020c](https://github.com/Edirom/WeGA-WebApp/commit/7a40020cb5ba082465888951a0e2762f446c7fa8)
+* fixed numbering for ordered lists, closes #200 [34ecd9eb](https://github.com/Edirom/WeGA-WebApp/commit/34ecd9eb3009b2eb449d04d0dad06a71b0d36104)
+* reading $api:max-limit from swagger.conf [315f8e4b](https://github.com/Edirom/WeGA-WebApp/commit/315f8e4b3b6136796af0b8a7703977f3c2ba5a22)
+* Prevent the grabbing of external resources from web crawlers [b8a1f260](https://github.com/Edirom/WeGA-WebApp/commit/b8a1f2604ee7fb6c38221bd0c6257bd62643cd2b)
+* added search in notes to writings [a7ec75f4](https://github.com/Edirom/WeGA-WebApp/commit/a7ec75f403623f2a444554eab4f91ff56a52c205)
+* added search within notes for documents [ddad7119](https://github.com/Edirom/WeGA-WebApp/commit/ddad7119f556d9af68bce0801d5b6dec1acfa8dc)
+* added display of figures for news [4d733840](https://github.com/Edirom/WeGA-WebApp/commit/4d7338400ac08c6c4324389729622fc4f1830640)
+
+
 ## v3.1.0
 
 Main features:
