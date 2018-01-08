@@ -1,3 +1,14 @@
+## v3.2.1
+
+This is a hot fix release for the current 3.2 version which fixes some issues with the NativeStructuralIndexWorker.java and addresses some Saxon warnings.
+
+* transform work titles with a combination of TEI and MEI templates [6a50f404](https://github.com/Edirom/WeGA-WebApp/commit/6a50f404d16af42a1dd4699a68f456b5d8dfc88d)
+* some replacements of `ancestor` with `ancestor-or-self` to avoid errors in the logs; error message was: "ERROR (NativeStructuralIndexWorker.java
+[findAncestorsByTagName]:256) - Error while searching structural index:
+null" [8f442a38](https://github.com/Edirom/WeGA-WebApp/commit/8f442a38cce90166864ff79d44998f181f7b6ddf) and  [1117f3f8](https://github.com/Edirom/WeGA-WebApp/commit/1117f3f80d7c834d7134ab8e308d078fda702e76)
+* small css fix for popover, closes #214 [048a68a3](https://github.com/Edirom/WeGA-WebApp/commit/048a68a3a044d192e14c097187dd0de030c49388)
+
+
 ## v3.2.0
 
 Main features:
