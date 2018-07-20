@@ -1,3 +1,57 @@
+## v3.3.0
+
+Main features:
+
+* added work singleView [#169](https://github.com/Edirom/WeGA-WebApp/issues/169)
+* aligned the display of summary and incipt for letters, documents and writings [#223](https://github.com/Edirom/WeGA-WebApp/issues/223)
+* chronology filter now listens to other facets [#146](https://github.com/Edirom/WeGA-WebApp/issues/146)
+
+More changes:
+
+* add regression test for works, closes [#169](https://github.com/Edirom/WeGA-WebApp/issues/169) [3b0b0855](https://github.com/Edirom/WeGA-WebApp/commit/3b0b08553c5820caca514745367b3becc19d3312)
+* correct spelling of WeGA expansion [dd0d3cee](https://github.com/Edirom/WeGA-WebApp/commit/dd0d3ceee21a7fe877793b149c1d0b7fe2e00aaf)
+* add works to sitemap [#169](https://github.com/Edirom/WeGA-WebApp/issues/169) [4c3b3ce0](https://github.com/Edirom/WeGA-WebApp/commit/4c3b3ce0af88f21a47bf5d66ec3caa0cef91613d)
+* add works BEACON file and redirections [#169](https://github.com/Edirom/WeGA-WebApp/issues/169) [8ede6222](https://github.com/Edirom/WeGA-WebApp/commit/8ede6222417eada28dde6aef3051e2b29fb9e2df)
+* consolidate processing of nameLike elements [5fd139d4](https://github.com/Edirom/WeGA-WebApp/commit/5fd139d418abbdd59729aa03dac2a63b19c5fa73)
+* fix display of breadcrumb for orgs [b0a505cc](https://github.com/Edirom/WeGA-WebApp/commit/b0a505ccbecb52b32e4e2687f95572aad9939166)
+* remove display of dedicatees from the basic data [e6d6cb8c](https://github.com/Edirom/WeGA-WebApp/commit/e6d6cb8c93e1565dd0020a09c60fb5288cb9c751)
+* fix some wikipedia styling [483c58a6](https://github.com/Edirom/WeGA-WebApp/commit/483c58a67335e1cf36b6c6e1ae4096ae4d8df499)
+* add image URL to editorial for external images, closes [#164](https://github.com/Edirom/WeGA-WebApp/issues/164) [8ae721d9](https://github.com/Edirom/WeGA-WebApp/commit/8ae721d98796244686c2047c639617468c5cf3e3)
+* center floatingTexts [#194](https://github.com/Edirom/WeGA-WebApp/issues/194) [58510e01](https://github.com/Edirom/WeGA-WebApp/commit/58510e01f94e3c15d2092d948696c386b8871f2f)
+* fix diaries range filter [c4f084ff](https://github.com/Edirom/WeGA-WebApp/commit/c4f084ffa33e972963ff3de4e7aac7fd7e82ce52)
+* fix for empty search results, closes [#146](https://github.com/Edirom/WeGA-WebApp/issues/146) [791414bc](https://github.com/Edirom/WeGA-WebApp/commit/791414bcd90c53a7f8119410d3e827a0636ea15d)
+* keep old date range when sliding [988897db](https://github.com/Edirom/WeGA-WebApp/commit/988897dbf57eb9f700b9ca78df4850d47ec78520)
+* date slider responds to other filters [b41aed4c](https://github.com/Edirom/WeGA-WebApp/commit/b41aed4c76650fb61416de1f984daab0c9fc1af3)
+* make "what-happened-on-this-day" dynamic [3f3832c1](https://github.com/Edirom/WeGA-WebApp/commit/3f3832c1c42ee5850a4cc6cd3a6c793c74b3a4fc)
+* fix computed display of forename-surname, closes [#225](https://github.com/Edirom/WeGA-WebApp/issues/225) [7d018234](https://github.com/Edirom/WeGA-WebApp/commit/7d01823476426e7c0cb608e4c24b9e0121073efc)
+* fix display of tei:rs in tei:correspAction [c11ec985](https://github.com/Edirom/WeGA-WebApp/commit/c11ec98586cb7fc89399fc3501bf90287f35ad3c)
+* summary takes precedence for revealed note [30198533](https://github.com/Edirom/WeGA-WebApp/commit/3019853317002666a53cae98fd23a31a6a17402f)
+* fix for new(?) respStmt location, fixes [#222](https://github.com/Edirom/WeGA-WebApp/issues/222) [64841559](https://github.com/Edirom/WeGA-WebApp/commit/6484155945e2443ddba907bb415e3fa89e3239f2)
+* some more ordering: drafts to come first [f4842d05](https://github.com/Edirom/WeGA-WebApp/commit/f4842d051697538a5e75407ca0650bab7d76d393)
+* added support for correspondence subcategory 'dedication' [f3c4c32d](https://github.com/Edirom/WeGA-WebApp/commit/f3c4c32df2a27cf1cc47c6318e47513ae6d58492)
+* fixed the display of names in the context box [#220](https://github.com/Edirom/WeGA-WebApp/issues/220) [34760cde](https://github.com/Edirom/WeGA-WebApp/commit/34760cdeb546a2774f552bce366d5b24183fbd64)
+* fix: lang:get-language-string() may return the empty string [0efe1ea4](https://github.com/Edirom/WeGA-WebApp/commit/0efe1ea474ca363f4363ee537b6d0e1c68775e21)
+* added translation for related documents in context box [eb0d2057](https://github.com/Edirom/WeGA-WebApp/commit/eb0d2057116f5d024811bcf1c4439e54186b0bc5)
+* preventing log entries for 'indices' and 'home' [7c3e49ad](https://github.com/Edirom/WeGA-WebApp/commit/7c3e49ad280bd7e67aaaaf8ffd0a5b52624a9967)
+* promoting creation date, closes [#219](https://github.com/Edirom/WeGA-WebApp/issues/219) [fa20cf76](https://github.com/Edirom/WeGA-WebApp/commit/fa20cf76aad8b48342f05105fd57c3abab1859bf)
+* changed normalized date to latest possible date, closes [#218](https://github.com/Edirom/WeGA-WebApp/issues/218) [08e36357](https://github.com/Edirom/WeGA-WebApp/commit/08e36357d33df80be89bfe5abb5ff5559fc04a93)
+* fixed the 'undated' filter [c686d3df](https://github.com/Edirom/WeGA-WebApp/commit/c686d3dfbde4c0fcef583fd00c52173e5e87c1cb)
+* added UUID to `bibl/@source` and references to it [9162354a](https://github.com/Edirom/WeGA-WebApp/commit/9162354a587e78d69c29d2230d9289abd6dcedff)
+* some fixes to the cmif export [338f3d0e](https://github.com/Edirom/WeGA-WebApp/commit/338f3d0e97419a35d7d4f3fef1c1599e25169708)
+* currently not upgrading to version 5 [ed31b8c2](https://github.com/Edirom/WeGA-WebApp/commit/ed31b8c2116d9265edaf1766ab8c01085b8db395)
+* more robustness for linking functions [9b0f5e32](https://github.com/Edirom/WeGA-WebApp/commit/9b0f5e32b01fdc2e1e28ecde029fba4fa4133a59)
+* setting the variable `$config:data-collection-path` via options file. [b06dec5a](https://github.com/Edirom/WeGA-WebApp/commit/b06dec5a584a4f44f400d771128a3d2063997810)
+* fixes toc when no `@xml:lang` is present [0ba1cd9e](https://github.com/Edirom/WeGA-WebApp/commit/0ba1cd9e11bafc88408052d96ade603aeb362732)
+* added preview popovers for work relators [50deaa71](https://github.com/Edirom/WeGA-WebApp/commit/50deaa71dd2ff071b9784f21cae815bb1e70a7c2)
+* reduced set of contributors to distinct values [7ba890f2](https://github.com/Edirom/WeGA-WebApp/commit/7ba890f2104e60a2df01d480609cd030f06df405)
+* adding totalRecordCount to HTTP response headers for the API [14c78410](https://github.com/Edirom/WeGA-WebApp/commit/14c78410f0bc816eaa9cecef8afb883ec3d37cda)
+* Update app.xqm [ca3bc152](https://github.com/Edirom/WeGA-WebApp/commit/ca3bc152a05d3befc94976ace825179444925a75)
+* added Dockerfile for testing [c3bf8114](https://github.com/Edirom/WeGA-WebApp/commit/c3bf81146163be13ba504aa3783fb19ead9b2297)
+* made `app:word-of-the-day()` more robust when failing to fetch letters [1e582c2e](https://github.com/Edirom/WeGA-WebApp/commit/1e582c2e5381e53c84588e9671e1bd1af4468c04)
+* suppress external calls for empty filenames [67a71088](https://github.com/Edirom/WeGA-WebApp/commit/67a710882d46e7a0a036d602815099866dec3292)
+
+
+
 ## v3.2.1
 
 This is a hot fix release for the current 3.2 version which fixes some issues with the NativeStructuralIndexWorker.java and addresses some Saxon warnings.
