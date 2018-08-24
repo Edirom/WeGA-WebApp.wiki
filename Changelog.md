@@ -1,3 +1,14 @@
+## v3.3.1
+
+This is a bug fix release for the current version 3.3.
+Especially, it re-enables the Cross-Origin Resource Sharing (CORS) for the WeGA API.
+
+* add CORS header to various output streams, closes #231 [9e4376f6](https://github.com/Edirom/WeGA-WebApp/commit/9e4376f618a85532fde92d42227e5a2f4d0bdc09)
+* add animated highlighting of historic footnotes, closes #226 [27b323da](https://github.com/Edirom/WeGA-WebApp/commit/27b323da0ee288c66a6b73e8bfb50d986a7f656e)
+* remove empty title from popovers, closes #229 [a825d53e](https://github.com/Edirom/WeGA-WebApp/commit/a825d53ef6ab5564b18083225535907ed6e22b9f)
+* exclude mentions within mei:revisionDesc from backlinks, closes #228 [59fb8fe0](https://github.com/Edirom/WeGA-WebApp/commit/59fb8fe0c78ce9e257d80075f29b8cea33939303)
+
+
 ## v3.3.0
 
 Main features:
