@@ -1,3 +1,36 @@
+## v3.4.0
+
+Main features:
+
+* added JSON-LD output
+* added support for external images via IIIF manifests [11cab558](https://github.com/Edirom/WeGA-WebApp/commit/11cab558bbce538e664fa0d38744a593b3264468)
+* added support for "addenda & corrigenda" of the printed volumes [#240](https://github.com/Edirom/WeGA-WebApp/issues/240)
+* included csLink widget [#251](https://github.com/Edirom/WeGA-WebApp/issues/251)
+* added Travis integration and automated tests
+* switched from Leaflet to OpenSeaDragon as image viewer 
+
+More changes:
+
+* fix for display of related items [1a77556d](https://github.com/Edirom/WeGA-WebApp/commit/1a77556d5a31c85b4042ee051aa217f54e0661b6)
+* use CSS features for handling overflow [be68a139](https://github.com/Edirom/WeGA-WebApp/commit/be68a13958ec7b4c86c401ad78aac0d34ec42379)
+* remove duplicate entries of thematic commentaries from editorial [69dce702](https://github.com/Edirom/WeGA-WebApp/commit/69dce702cb3b6bcc1a423f51ada49137e76d71a8)
+* some refactoring and improvements to the grabbing of place images [f4ea4c39](https://github.com/Edirom/WeGA-WebApp/commit/f4ea4c39910d2cc168ce79f1c8a0bfe2e43f7f63)
+* process tests in parallel [883e08fe](https://github.com/Edirom/WeGA-WebApp/commit/883e08fe195f9c2df6189b6249612c94eb7cade0)
+* translate download modal [#250](https://github.com/Edirom/WeGA-WebApp/issues/250)
+* add english localization for range slider [17f9d248](https://github.com/Edirom/WeGA-WebApp/commit/17f9d24892ead43874755febd2aa047bc748f419)
+* add date slider to documents list view [#247](https://github.com/Edirom/WeGA-WebApp/issues/247)
+* add (new) subtypes for documents and letters [987ba505](https://github.com/Edirom/WeGA-WebApp/commit/987ba50596322eba9c89117d88bf3ab3cc598802)
+* add styling for rend=smaller [#245](https://github.com/Edirom/WeGA-WebApp/issues/245)
+* fix for nested html:a in the output [38d965d8](https://github.com/Edirom/WeGA-WebApp/commit/38d965d83f049078067c110ee037b1d56fea6178)
+* fix computation of cell width [31143166](https://github.com/Edirom/WeGA-WebApp/commit/31143166ef8e77c023fdb9227d1a33be2382ce69)
+* improve processing of `tei:g` [82f89f04](https://github.com/Edirom/WeGA-WebApp/commit/82f89f0479649a8a43aa3fa66116791f9788b614)
+* move querying of licence information to the query module [d455528a](https://github.com/Edirom/WeGA-WebApp/commit/d455528a849e3ee5408d4ef9e94956a946ad1998)
+* turn tei:workName and  tei:settlement into proper html:a links [8d335b91](https://github.com/Edirom/WeGA-WebApp/commit/8d335b915bac89571950bd6e8eeab3d03f440523)
+* add processing of tei:accMat [#238](https://github.com/Edirom/WeGA-WebApp/issues/238)
+* switched from Bower to Yarn as our build tool
+
+
+
 ## v3.3.1
 
 This is a bug fix release for the current version 3.3.
