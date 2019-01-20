@@ -27,7 +27,7 @@ More changes:
 * move querying of licence information to the query module [d455528a](https://github.com/Edirom/WeGA-WebApp/commit/d455528a849e3ee5408d4ef9e94956a946ad1998)
 * turn tei:workName and  tei:settlement into proper html:a links [8d335b91](https://github.com/Edirom/WeGA-WebApp/commit/8d335b915bac89571950bd6e8eeab3d03f440523)
 * add processing of tei:accMat [#238](https://github.com/Edirom/WeGA-WebApp/issues/238)
-* switched from Bower to Yarn as our build tool
+* switched from Bower to Yarn as our package manager
 
 
 
