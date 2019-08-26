@@ -1,3 +1,83 @@
+## v3.5.0
+
+Main features:
+
+* restyling/reworking of the editorial section [#212](https://github.com/Edirom/WeGA-WebApp/issues/212), [#307](https://github.com/Edirom/WeGA-WebApp/issues/307), 
+* various fixes regarding current eXistdb5: fix map notation, remove/replace calls to deprecated functions and modules
+* add repository facet for letters and documents
+* make the 'sic' version the default for the transcriptions
+* remove dependency on Findbuch server as hub for authority files and employ Wikidata instead [#269](https://github.com/Edirom/WeGA-WebApp/issues/269),
+* add healthcheck interface [#262](https://github.com/Edirom/WeGA-WebApp/issues/262),
+* (re-)implement search for dates within texts
+
+More changes:
+
+* updates to verbalization of tei:add and tei:subst [3244f52b](https://github.com/Edirom/WeGA-WebApp/commit/3244f52bd95557aaca70bcf3bcb6c26a93b20426)
+* improve translation of abbr popover titles [59ddaf85](https://github.com/Edirom/WeGA-WebApp/commit/59ddaf8535860ed28d2128121157dbd73229cb44)
+* output textConst notes from notesStmt [08511365](https://github.com/Edirom/WeGA-WebApp/commit/0851136556dede31cdadf1fc0c1687008de82356)
+* enquote incipits [5f7b7e45](https://github.com/Edirom/WeGA-WebApp/commit/5f7b7e4544ef3864b8599741db3593651267ab49)
+* add some redirects for Weber-Studien [a6a9a5d1](https://github.com/Edirom/WeGA-WebApp/commit/a6a9a5d1387acbe2e15cbab6a7f8987448570b8f)
+* align processing of var and addenda docTypes [5032bb61](https://github.com/Edirom/WeGA-WebApp/commit/5032bb61606144edbe0483d47f7340e4e5f011d8)
+* suppress processing of footnotes in lemma mode [a05bcaaa](https://github.com/Edirom/WeGA-WebApp/commit/a05bcaaa1f42f39f5bf1a3471f7e88bbda2bdf9d)
+* consider `lem/@wit` when printing witness text source [4d26a476](https://github.com/Edirom/WeGA-WebApp/commit/4d26a476d8c3c17e9f22401631b5f1c1c195440c)
+* enhance verbalization of substitutions [96ce3345](https://github.com/Edirom/WeGA-WebApp/commit/96ce3345f74669a94d314296b1b9420142c8c938)
+* add processing of `mei:geogName` [39a6612b](https://github.com/Edirom/WeGA-WebApp/commit/39a6612b9ee8f98b0c152a6932603e6ec3831b0c)
+* fix computation of note lemmata [02273c15](https://github.com/Edirom/WeGA-WebApp/commit/02273c15c70b4a3055117c97c4bb91fe565ebebb)
+* fix `query:summary()` for multilingual summaries [c1191227](https://github.com/Edirom/WeGA-WebApp/commit/c119122739bd2e026fd3854c827a8dbf0a0640ed)
+* remove deprecated function map:new [c4ec255b](https://github.com/Edirom/WeGA-WebApp/commit/c4ec255b90316dfc9e6dfb22cbdb421f0a743be7)
+* remove deprecated function `util:serialize()` [d6e06a0d](https://github.com/Edirom/WeGA-WebApp/commit/d6e06a0dc74ca52bdbb2b1e8679f55da51432dee)
+* fix outdated ':=' notation in map expressions [61f5d6cd](https://github.com/Edirom/WeGA-WebApp/commit/61f5d6cd5cdca9c4df697debb3c340ab7c5b47ca)
+* prevent unintended witness output [b1dfb602](https://github.com/Edirom/WeGA-WebApp/commit/b1dfb602662e2d07b39f0ad1373cceb9d4d9f4c7)
+* remove empty subtitles [a0c986a0](https://github.com/Edirom/WeGA-WebApp/commit/a0c986a0573e1cc1002e5a88815dcb2104deea6d)
+* improve work subtitles [1d052a57](https://github.com/Edirom/WeGA-WebApp/commit/1d052a57351d986d7d3c2f7191d74b8927585400)
+* add `rend='erased'` to processing of tei:del [a7018452](https://github.com/Edirom/WeGA-WebApp/commit/a7018452fb88fd2db0d4b04e1a0e05fe88e7078a)
+* display `tei:gap` in lemmata [27295a59](https://github.com/Edirom/WeGA-WebApp/commit/27295a5944da9edf20e344f79c77be9a688372b1)
+* fix duplicate output of tei:gap in apparatus [d56cc033](https://github.com/Edirom/WeGA-WebApp/commit/d56cc033bbd02f2638c4e6cf420935978aacb2a9)
+* suppress empty quotation marks [dddaf52e](https://github.com/Edirom/WeGA-WebApp/commit/dddaf52e42324424e96db639f015459297a4a064)
+* process quotations etc. in every mode [3777509a](https://github.com/Edirom/WeGA-WebApp/commit/3777509abf8ea5c80ef64d65883857508962b988)
+* make the 'sic' version the default [08062874](https://github.com/Edirom/WeGA-WebApp/commit/08062874057e6ef47f6c75ccc441556d0f253370)
+* update mode for processing of lemmas [71a8a31e](https://github.com/Edirom/WeGA-WebApp/commit/71a8a31e402816237f668f36415dea88486c5d98)
+* tei_lemma styling for popover and apparatus [5612dec9](https://github.com/Edirom/WeGA-WebApp/commit/5612dec979c1d79f3d317adaf2c183f2c6c1e3c3)
+* updates regarding the new enquote policy [a4816cd4](https://github.com/Edirom/WeGA-WebApp/commit/a4816cd48e00774cd822ff6ef89e4c43696a3a01)
+* force named template to stick to the current mode [73bfa053](https://github.com/Edirom/WeGA-WebApp/commit/73bfa053c9155ea50b5090be438f31b1737c7711)
+* fix `wega:enquote()` to cope with arbitrary input [9318e261](https://github.com/Edirom/WeGA-WebApp/commit/9318e261cccf014bb140a9d9c716bc58272e6b40)
+* add localization for note titles [7b8ec2a4](https://github.com/Edirom/WeGA-WebApp/commit/7b8ec2a43a0ff7459c1c2fc8449a609e1c873b9b)
+* fix for multiple IDs of the same kind [be228632](https://github.com/Edirom/WeGA-WebApp/commit/be2286325fc5a2d3e5ac7ece58a65c085d9bc413)
+* pointer for revealed letters [4b23edec](https://github.com/Edirom/WeGA-WebApp/commit/4b23edeca2031128b129db422cd251e086aedfa1)
+* support grabbing wikipedia articles by VIAF ID [597add6d](https://github.com/Edirom/WeGA-WebApp/commit/597add6d3b170fb0e2b193ca375c1639ba076408)
+* popover title localization [beb9d58f](https://github.com/Edirom/WeGA-WebApp/commit/beb9d58fbb63ed0f41b549b726ef6cd55bbd4ba2)
+* add dedicated template rule for `tei:sic` within bibliographic contexts [d2fa6c32](https://github.com/Edirom/WeGA-WebApp/commit/d2fa6c32e2fce68bece29b9a8f9a335f2dfa3eaa)
+* add support for nested `tei:supplied` [a6411ce8](https://github.com/Edirom/WeGA-WebApp/commit/a6411ce8525513c383f0209bf1a0b2389fdf6260)
+* refactor `mg:wikipedia-images()` [328a4b31](https://github.com/Edirom/WeGA-WebApp/commit/328a4b318e4bb3ac5198dc01f2e804c2868d8b74)
+* add comment [a6e61fae](https://github.com/Edirom/WeGA-WebApp/commit/a6e61faec896dacc003349c0c6a55a5ab7c1fb55)
+* adjust function call to pass namespace [3914ef3d](https://github.com/Edirom/WeGA-WebApp/commit/3914ef3d036ba93d64d507647dade80fcd9f9d1e)
+* fix sort key [6ba9a024](https://github.com/Edirom/WeGA-WebApp/commit/6ba9a024dd45f68a4ec1900225efb8347160dcb6)
+* replace calls to deprecated functions [5ffe9fcb](https://github.com/Edirom/WeGA-WebApp/commit/5ffe9fcbd1a8824755b40a62b91465b111dbbdee)
+* remove deprecated functions and modules [51e42b84](https://github.com/Edirom/WeGA-WebApp/commit/51e42b849b23ae124659dfafc1f7a630a204cef9)
+* remove imports of deprecated httpclient modul [e39a39ef](https://github.com/Edirom/WeGA-WebApp/commit/e39a39ef1c3acb93f310af571f95943bbbd414d7)
+* remove imports of modul datetime [d60081cf](https://github.com/Edirom/WeGA-WebApp/commit/d60081cf0874697ba33a219002e1f23639ada103)
+* elaborate processing of `tei:msName` [031e85b9](https://github.com/Edirom/WeGA-WebApp/commit/031e85b97af3e529ab6c5406eda304b97812a758)
+* move opus number into preview title [554b5739](https://github.com/Edirom/WeGA-WebApp/commit/554b5739da6fb8a74c1753b748819cc3c11da642)
+* change function return values from `emtpy()` to `empty-sequence()` [7ee584bb](https://github.com/Edirom/WeGA-WebApp/commit/7ee584bbc072d86c7b3056e25873fa8ca13072d3)
+* add Stiftsbiblioteket i Stadsbiblioteket Linköping to facsimile whitelist [528b88ce](https://github.com/Edirom/WeGA-WebApp/commit/528b88cefe3a42f9926becc971bdd6204036943b)
+* move creation of new IDs to the proper API endpoint [80c8bd22](https://github.com/Edirom/WeGA-WebApp/commit/80c8bd22dda1b4c3c05ec9fc76268cc7135c04ed)
+* add `/application/status` endpoint to API [d0b099f9](https://github.com/Edirom/WeGA-WebApp/commit/d0b099f972e2ca39ab25e16539b13249bf851684)
+* add support for dynamically updating swagger.json [ddcca7a9](https://github.com/Edirom/WeGA-WebApp/commit/ddcca7a9329e9971fe7fbef25a5f95acabf179f8)
+* remove dependency on Findbuch server as hub for authority files [65a7ff3b](https://github.com/Edirom/WeGA-WebApp/commit/65a7ff3b8c97a4be5770eb2754d531c00e98a307)
+* minor aesthetic adjustments: removed document button bg gradient, use fa icon for breadcrumb [c4f2d8dc](https://github.com/Edirom/WeGA-WebApp/commit/c4f2d8dcc6d0aba45d4ad1a8bf6957abdd9948ad)
+* adjust diaries processing for new `tei:seg/@type='accounting'` [c6f11f70](https://github.com/Edirom/WeGA-WebApp/commit/c6f11f701cdc624964dc9f36867cedac2296e351)
+* add extra margin between writingSessions [4492a29f](https://github.com/Edirom/WeGA-WebApp/commit/4492a29fba6ef30b5c5f0f79926b8ff96bb91da2)
+* remove whitespace before gap [f2aacc91](https://github.com/Edirom/WeGA-WebApp/commit/f2aacc9104b7c6b9a1ce00c549a649c82daa4a70)
+* added more recursive processing for nested `tei:choice` [7ef1f4c0](https://github.com/Edirom/WeGA-WebApp/commit/7ef1f4c0ad6f78dbbdaacc95f0527b2f1abafc22)
+* add tei:eg to paragraph separators [bd3ff59b](https://github.com/Edirom/WeGA-WebApp/commit/bd3ff59b0f50e415d48466c3e6498cda81637398)
+* add dedicated rule for internal refs [376fafb2](https://github.com/Edirom/WeGA-WebApp/commit/376fafb2b4cf5033a9b6a25566ac37d86a8d93cf)
+* fix links to places [259ad1e4](https://github.com/Edirom/WeGA-WebApp/commit/259ad1e4e210a157d03a43bc852305c5430f7592)
+* exclude largish unnecessary lib directories from xar package [74ba062d](https://github.com/Edirom/WeGA-WebApp/commit/74ba062da864b092979148db542bb86b15d8e091)
+* update SMuFL fonts and refactor build [7e1dd58e](https://github.com/Edirom/WeGA-WebApp/commit/7e1dd58eaf861b7463b561c57e31d04fc7f399f2)
+* update charDecl.xml [4584e2b8](https://github.com/Edirom/WeGA-WebApp/commit/4584e2b8c27a79845aff6ce5b6512b5d9a5a5bcf)
+
+
+
 ## v3.4.0
 
 Main features:
