@@ -2,12 +2,12 @@
 
 Main features:
 
-* restyling/reworking of the editorial section [#212](https://github.com/Edirom/WeGA-WebApp/issues/212), [#307](https://github.com/Edirom/WeGA-WebApp/issues/307), 
+* restyling/reworking of the editorial section [#212](https://github.com/Edirom/WeGA-WebApp/issues/212), [#307](https://github.com/Edirom/WeGA-WebApp/issues/307)
 * various fixes regarding current eXistdb5: fix map notation, remove/replace calls to deprecated functions and modules
 * add repository facet for letters and documents
-* make the 'sic' version the default for the transcriptions
-* remove dependency on Findbuch server as hub for authority files and employ Wikidata instead [#269](https://github.com/Edirom/WeGA-WebApp/issues/269),
-* add healthcheck interface [#262](https://github.com/Edirom/WeGA-WebApp/issues/262),
+* make the 'sic' version the default for transcriptions
+* remove dependency on Findbuch server as hub for authority files and employ Wikidata instead [#269](https://github.com/Edirom/WeGA-WebApp/issues/269)
+* add healthcheck interface [#262](https://github.com/Edirom/WeGA-WebApp/issues/262)
 * (re-)implement search for dates within texts
 
 More changes:
