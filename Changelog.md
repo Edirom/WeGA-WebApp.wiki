@@ -1,3 +1,13 @@
+## v3.5.1
+
+This is a hot fix release for the current version 3.5.
+
+Fixes:
+
+* invalid swagger.json file [#319](https://github.com/Edirom/WeGA-WebApp/issues/319)
+* false positives in date search [#318](https://github.com/Edirom/WeGA-WebApp/issues/318)
+
+
 ## v3.5.0
 
 Main features:
