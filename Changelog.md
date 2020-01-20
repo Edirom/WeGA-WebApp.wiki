@@ -1,3 +1,55 @@
+## v4.0.0
+
+Main features:
+
+* update to [Bootstrap 4](https://getbootstrap.com) framework – many thanks to @jakosch (Jakob Schmidt) for the migration! 
+* improve search interface with quick filter options [#327](https://github.com/Edirom/WeGA-WebApp/issues/327)
+* improve overall responsive design [#339](https://github.com/Edirom/WeGA-WebApp/issues/339)
+* update to [SwaggerUI 3](https://swagger.io/tools/swagger-ui/) [#268](https://github.com/Edirom/WeGA-WebApp/issues/268)
+* cross link apparatus entries with their corresponding note in the text [#310](https://github.com/Edirom/WeGA-WebApp/issues/310)
+
+More changes: 
+
+* some minor adjustments of sizes for smaller screens [f2763f4d](https://github.com/Edirom/WeGA-WebApp/commit/f2763f4d0c9f784b20cd8c44bd52bbc20bc1f04b)
+* fix breadcrumb for multiple occurences of the same key [3aae9db0](https://github.com/Edirom/WeGA-WebApp/commit/3aae9db0a3f7b62d37de9019d9461e47becc5716)
+* grab document ID from XML download link [7891a0e6](https://github.com/Edirom/WeGA-WebApp/commit/7891a0e6efb7090ec136c8d6b16463cc3c3fe947)
+* adjust columns for various device sizes [cdb15fcb](https://github.com/Edirom/WeGA-WebApp/commit/cdb15fcbb13c5e3fe9ff2d73defa543b8e2db73c)
+* back button only on md up [82866206](https://github.com/Edirom/WeGA-WebApp/commit/828662067b4cf6079ed7cc16bf0ffd7b898a6b48)
+* scrolling breadcrumbs for smaller displays (#339) [2c30ab95](https://github.com/Edirom/WeGA-WebApp/commit/2c30ab95bd84dcb675d021874209fe9c77826d10)
+* improve responsiveness of pagination [486bfd78](https://github.com/Edirom/WeGA-WebApp/commit/486bfd7832ea0866e9200901ac218fc151dec1be)
+* enhance generation of incipits  (#340) [1565b26c](https://github.com/Edirom/WeGA-WebApp/commit/1565b26ca80b07310ba64a066ed68cb38e3ab529)
+* catch multiple anonymous authors #316 [66d0e234](https://github.com/Edirom/WeGA-WebApp/commit/66d0e2344707344af5debcd9fff304cb3532b2b7)
+* introducing aria-expanded for collapsibles, auto collapse on small displays, many small tweaks for small displays (#339) [f1d269b6](https://github.com/Edirom/WeGA-WebApp/commit/f1d269b64edb6c926a16087f9baad80f1e105598)
+* output author names in editorial, closes #315 (#336) [1ca69cd3](https://github.com/Edirom/WeGA-WebApp/commit/1ca69cd388dbad2acf6694f72bec301b8546f0d8)
+* restructure nav, some fixes for small screens (fix #335) [1ade7ab3](https://github.com/Edirom/WeGA-WebApp/commit/1ade7ab3fa600ce978625705a4c28290a1705aac)
+* add disclaimer for external data [a3ed3989](https://github.com/Edirom/WeGA-WebApp/commit/a3ed3989530dad73baafedf5ca80566c8d3e03d9)
+* fix date search [33795ce1](https://github.com/Edirom/WeGA-WebApp/commit/33795ce109557a638fdf21ac66646c05ff8ca261)
+* fix toggling of highlighting of mentioned entitites [be796f1b](https://github.com/Edirom/WeGA-WebApp/commit/be796f1b122463e0172bce9519c728ffb199d908)
+* rework search filters to allow for easy un-/checking of items, closes #327 (#331) [49c04fc2](https://github.com/Edirom/WeGA-WebApp/commit/49c04fc22b4d233605a5a3e77c8ca83c3c9468c8)
+* allow for different authors in the URL, closes #316 (#333) [47b30084](https://github.com/Edirom/WeGA-WebApp/commit/47b300840dfb7310aca428866ba801a4554abe9d)
+* rework the grabbing of manifest files to use promises, closing #277 [518412b9](https://github.com/Edirom/WeGA-WebApp/commit/518412b9d80b6ea0a2933e38c42f252547dfcac3)
+* adding a search session and query parameter to singleViews, closes #282 (#329) [e0fd5901](https://github.com/Edirom/WeGA-WebApp/commit/e0fd5901a9b4e41169dfe37cf40e21a5226a92b1)
+* fix gndo namespace declaration [b3767f96](https://github.com/Edirom/WeGA-WebApp/commit/b3767f96bdbb2a330288bf1d025f98aa7f20e72c)
+* update error function signatures [b703bb62](https://github.com/Edirom/WeGA-WebApp/commit/b703bb625305abd0fee983d6a5b03fee03d6fb5e)
+* add extra line with ellipsis, closes #322 [7b168738](https://github.com/Edirom/WeGA-WebApp/commit/7b168738511d59881b97a2c0970b1d9b2d2a34de)
+* reduce default max lines to 6, #322 [18be4e84](https://github.com/Edirom/WeGA-WebApp/commit/18be4e841b71909fdb07960430282c8863aca9b4)
+* add MEI download modal, closes #321 [6110e293](https://github.com/Edirom/WeGA-WebApp/commit/6110e293f8d12faabd60308f38e778ae827d95f3)
+* constrain max lines for kwic output #322 [eb4bc82d](https://github.com/Edirom/WeGA-WebApp/commit/eb4bc82def3f82277297840721a2088e747f4e37)
+* add zenodo link to page template [e241d258](https://github.com/Edirom/WeGA-WebApp/commit/e241d25802e7f41b961f1314a174eba2894d6f9b)
+* split lib_components.dir into frontend and dev libs [8debce3b](https://github.com/Edirom/WeGA-WebApp/commit/8debce3b9a419ce40c9a49eb075b39bbdb6401c3)
+* add trailing new line [725cf0e0](https://github.com/Edirom/WeGA-WebApp/commit/725cf0e002abfe250596678a82297919e33c7100)
+* fix styling of loading spinners [7232c4ee](https://github.com/Edirom/WeGA-WebApp/commit/7232c4eebccfd372e688e3df70d0764bce97279d)
+* replace less with sass [2362b4db](https://github.com/Edirom/WeGA-WebApp/commit/2362b4db4c78bc3f4d74137c36a9306f39f8ba99)
+* fix hiding of "per page" buttons if few searchresults [1a7359aa](https://github.com/Edirom/WeGA-WebApp/commit/1a7359aaa30424c6654da33d123d0fef08cc606c)
+* textsource `<ul>` instead of `<ol>` [e5c0d436](https://github.com/Edirom/WeGA-WebApp/commit/e5c0d436ed38d0f7e4f6625a3d57a8e1f195270c)
+* change default libs dir [3d522ff8](https://github.com/Edirom/WeGA-WebApp/commit/3d522ff80ef8a009ad3da929f9ca387e4edcb38b)
+* reduce number of packaged libs by using frontend-dependencies (requires lib_components.dir to be set to "libs") [827fb766](https://github.com/Edirom/WeGA-WebApp/commit/827fb766285d427f845c02d0637edb20ac056760)
+* short mode in app:printCorrespondentName (with popover) and implementation in letter context [ef7376eb](https://github.com/Edirom/WeGA-WebApp/commit/ef7376eb2f3232208ac9955192a8c0cc89be383e)
+* greedynav enhancement (active hidden-links, auto hide) [5620d2b7](https://github.com/Edirom/WeGA-WebApp/commit/5620d2b7899a8a7783d23bfc4af2a124da9aef3e)
+* hide pagination if not needed [a51b6783](https://github.com/Edirom/WeGA-WebApp/commit/a51b67831d6a020fcd1c28b62f9b6dc224e02a48)
+
+
+
 ## v3.5.1
 
 This is a hot fix release for the current version 3.5.
