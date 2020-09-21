@@ -1,3 +1,51 @@
+## v4.2.0
+
+NB: The release 4.1.0 was intentionally skipped because of an unwanted pre-release of a development version which showed up as "4.1.0".
+
+Main features: 
+
+* replace "[selectize](https://selectize.github.io/selectize.js/)" plugin with "[select2](https://select2.org)" [#350](https://github.com/Edirom/WeGA-WebApp/issues/350)
+* add new API endpoint 'facets' for use with the new select2 plugin
+* apply filters recursively, making boolean AND the default for multiple options within one category  [#353](https://github.com/Edirom/WeGA-WebApp/issues/353)
+* add filter option for "facsimile available" [#359](https://github.com/Edirom/WeGA-WebApp/issues/359)
+
+More changes:
+
+* normalize-space lemmata [102c9130](https://github.com/Edirom/WeGA-WebApp/commit/102c9130907a70fb6216eaff0fe2c1fe512dc182)
+* preserve space for tei:add [e2d1e882](https://github.com/Edirom/WeGA-WebApp/commit/e2d1e88283919bda644f55197aca93eea862cd12)
+* put more effort in guessing image attributions [8e715529](https://github.com/Edirom/WeGA-WebApp/commit/8e7155291b664911b3415f31bb87083bf3d4df73)
+* make use of the `api:validate-*` functions for checking the sanity of parameter values [4b8974f5](https://github.com/Edirom/WeGA-WebApp/commit/4b8974f50d7efeabf557e3aca6711932385d19d2)
+* check mei:ref for backlinks [b04cba40](https://github.com/Edirom/WeGA-WebApp/commit/b04cba4075fdf7036341397d0f15accaa0dc7a8a)
+* support processing of mei:ref [c4d5a055](https://github.com/Edirom/WeGA-WebApp/commit/c4d5a055b7c012e1fbe50c34803b81a262f5ccb0)
+* improve check for linebreaks, closes #342 [93c6a00a](https://github.com/Edirom/WeGA-WebApp/commit/93c6a00ae2ef09bb64dfc37ea67893b3404c0c5e)
+* switch to node12 LTS for building [42b873ad](https://github.com/Edirom/WeGA-WebApp/commit/42b873ad3ffe2aae1c22e983811a10c26e6004bf)
+* add link to all_thematicCommentaries from start page [89ccbdb8](https://github.com/Edirom/WeGA-WebApp/commit/89ccbdb8dc77561e214a4e11f95ba88f0a769ffd)
+* add support for switching from master to main [bbe3c37c](https://github.com/Edirom/WeGA-WebApp/commit/bbe3c37c82ca3aaf8c605f7fc9e2816a73ae58fb)
+* rename whitelists to greenlists [b7ab8f32](https://github.com/Edirom/WeGA-WebApp/commit/b7ab8f3264df1429041380c0432219291bdb0080)
+* replace bootstrap4-toggle with native bootstrap custom-switch [78fda63b](https://github.com/Edirom/WeGA-WebApp/commit/78fda63b1d8200cb62deed49a9ac787f19fac858)
+* refactor build log output on dev page [344aefe3](https://github.com/Edirom/WeGA-WebApp/commit/344aefe3b8d22eefa59c61a28bdf0cd608afbccd)
+* add CORS to CMIF export [3cc84562](https://github.com/Edirom/WeGA-WebApp/commit/3cc84562af4ea9fec63e83fef0a56f344a234f40)
+* move beacon to separate module [6970cd15](https://github.com/Edirom/WeGA-WebApp/commit/6970cd15691b1c8a0cb6bd5c3b8c48b9a55e2d6e)
+* improve dev tools for fetching IDs [5bc4a350](https://github.com/Edirom/WeGA-WebApp/commit/5bc4a350a315bea6bae69887adb612b719f7836a)
+* refactor select2 ajax requests [b5fc52be](https://github.com/Edirom/WeGA-WebApp/commit/b5fc52beaacd1adf3b8c07800b6b4649bcdf769b)
+* refactor `active_facets()` [dcef2496](https://github.com/Edirom/WeGA-WebApp/commit/dcef2496c6f239c3622a3e708e96e5c2ebba2dee)
+* add various parameters related to search and facets [18ad1020](https://github.com/Edirom/WeGA-WebApp/commit/18ad1020cbf5bdab4102c5713a9f990498407dbb)
+* implement caching of facets [a19b9644](https://github.com/Edirom/WeGA-WebApp/commit/a19b964400a85a98bb2e40165bf3bf6c2542ef64)
+* Merge pull request #345 from Edirom/update2MEI4 [c107611a](https://github.com/Edirom/WeGA-WebApp/commit/c107611a455056a50076f59ee939069e0d0f7be4)
+* update test files location [517d58d4](https://github.com/Edirom/WeGA-WebApp/commit/517d58d47061bb6e39e8db564b13400c889f1302)
+* process new relation information on sources [3f302ab9](https://github.com/Edirom/WeGA-WebApp/commit/3f302ab939b217fe1e43d51b9b33e8e75a0f75e7)
+* replace `@classcode` with `@class` [f9b65107](https://github.com/Edirom/WeGA-WebApp/commit/f9b6510731b73dd764e6e87b8a7add78ffad1d13)
+* replace `mei:source` with `mei:manifestation` [c6ad3801](https://github.com/Edirom/WeGA-WebApp/commit/c6ad3801cdfb7a40b406421ead66d9db84982fc6)
+* replace `@dbkey` with `@codedval` [e4bcfd4c](https://github.com/Edirom/WeGA-WebApp/commit/e4bcfd4c48481bd26501f163e433458b1e3a768b)
+* better support for multiple targets on thematicCommentary notes [33ba1234](https://github.com/Edirom/WeGA-WebApp/commit/33ba123452b521150c49ea5c86051581c6277713)
+* add totalrecordcount http header to swagger config [fee4c6d8](https://github.com/Edirom/WeGA-WebApp/commit/fee4c6d8189503eeceabf418034afc284d9ff84c)
+* fix some rare case linebreaks issue in diaries, closes #283 [25e7733b](https://github.com/Edirom/WeGA-WebApp/commit/25e7733be07a54f4bd11fb99ade6cb0e3305edf7)
+* add output rendition to right diary column, closes #284 [17a6e421](https://github.com/Edirom/WeGA-WebApp/commit/17a6e421d1c6e1274cbfa2aad9c90a10bc0baee2)
+* make functions more robust against unknown/wrong IDs, closes #344 [d77f4bf4](https://github.com/Edirom/WeGA-WebApp/commit/d77f4bf4f4678ea07cbc1914e261bc92c852c635)
+* remove wrapper function `wdt:create-index-callback()` [4aa5ebbc](https://github.com/Edirom/WeGA-WebApp/commit/4aa5ebbc66e3dde49444e6ad9ba892ddaf39112a)
+
+
+
 ## v4.0.0
 
 Main features:
