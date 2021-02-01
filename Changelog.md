@@ -4,6 +4,7 @@ Main features:
 
 * upgrade from eXist3.3.0 to eXist5.2
 * improve display of the editorial sections "Responsibilities" and "Text Constitution"
+* replace [yuicompress](http://yui.github.io/yuicompressor/) with [minify](http://coderaiser.github.io/minify) for the build process
 
 More changes:
 
