@@ -1,3 +1,49 @@
+## v4.3.0
+
+Main features:
+
+* upgrade from eXist3.3.0 to eXist5.2
+* improve display of the editorial sections "Responsibilities" and "Text Constitution"
+
+More changes:
+
+* suppress full stop for textConstitutionNodes, fixes #377 [89f7d028](https://github.com/Edirom/WeGA-WebApp/commit/89f7d028eaf37f49673b3825302470148613a100)
+* fix display of nested additionalSources #371 [30c6d37a](https://github.com/Edirom/WeGA-WebApp/commit/30c6d37a83ea829cca720f02000756a1805f6a38)
+* replace yuicompress with minify, fixes #370 [b0efe9da](https://github.com/Edirom/WeGA-WebApp/commit/b0efe9daad7decb167001bdc9306644c4744f12f)
+* process tei:cb within wega-util:txtFromTEI() [fe3530ff](https://github.com/Edirom/WeGA-WebApp/commit/fe3530ffadb46d3e59ae8bfd625c6f38c5746f68)
+* support break attribute [5683299a](https://github.com/Edirom/WeGA-WebApp/commit/5683299a3e192bc071004b2f79d790fd9123bc22)
+* add new work series filter to Weber page [417b34b6](https://github.com/Edirom/WeGA-WebApp/commit/417b34b6eb0f51d0961877e528500d8136510afe)
+* improve regex for conditional full stops [2f442bd7](https://github.com/Edirom/WeGA-WebApp/commit/2f442bd7e51af3be752dcd8664ae0380a3d2dd54)
+* add support for new text types [3b603b28](https://github.com/Edirom/WeGA-WebApp/commit/3b603b285f6c7d6d11051d7fea4335162773beb6)
+* refactor some API endpoints [914136ea](https://github.com/Edirom/WeGA-WebApp/commit/914136eab226eb204854e77e597a7d2fe9fc3c57)
+* add XSL support for mei:q [e6119cdf](https://github.com/Edirom/WeGA-WebApp/commit/e6119cdfa0817793ba7812a8b04cdb4458fa7642)
+* normalize characterNames [231cb2c8](https://github.com/Edirom/WeGA-WebApp/commit/231cb2c8bd706bccca5344f0771eabad9c3f5ba3)
+* try to reduce memory consumption [dff6de50](https://github.com/Edirom/WeGA-WebApp/commit/dff6de5052e7d1f7589b4baa2dd3981ec003c334)
+* update Dockerfile to use eXist5.2.0 [c0f04b86](https://github.com/Edirom/WeGA-WebApp/commit/c0f04b86d6d5ed9e08b378ac0b87228e4797f50f)
+* support sameAs references to IIIF resources on tei:graphic elements [96381f03](https://github.com/Edirom/WeGA-WebApp/commit/96381f039d89038b5b220b04bb9847ec9548e951)
+* check for empty respStmts, closes #373 [f0b1458c](https://github.com/Edirom/WeGA-WebApp/commit/f0b1458c199c6435f1a083f281564522f6823612)
+* move popover anchor after deleted span, closes #372 [fc43fe0d](https://github.com/Edirom/WeGA-WebApp/commit/fc43fe0d7eda84fdad225cc2027f91e0d3e70e3a)
+* arrays for checkboxes, fixes #367 [2de2d75e](https://github.com/Edirom/WeGA-WebApp/commit/2de2d75e63874313baecabf6901a047b9485f87a)
+* add margin to pb symbol, closes #368 [79fe3508](https://github.com/Edirom/WeGA-WebApp/commit/79fe3508d7159eca206208d1bf8f45d8adf59db0)
+* fix parameter validation for biblioType [2de0b878](https://github.com/Edirom/WeGA-WebApp/commit/2de0b8785c7067c9e5897c84f4fd4cc73cc10b10)
+* add 'work-review' to writings filter [3a9bd884](https://github.com/Edirom/WeGA-WebApp/commit/3a9bd8843b82a26d65467832aa521e388f552e52)
+* process mei:annot [ae9adc2a](https://github.com/Edirom/WeGA-WebApp/commit/ae9adc2a9b16695e4a910593f40bdb0b38b2d112)
+* output general information about "textConst" [312ffc73](https://github.com/Edirom/WeGA-WebApp/commit/312ffc7397d07fa3d84c8b3b52738427c38ee906)
+* set semver-min [ec89ce46](https://github.com/Edirom/WeGA-WebApp/commit/ec89ce468a1136475b210b839711c0e7c27b9d35)
+* add function `core:index-keys-for-field()` [5d40748b](https://github.com/Edirom/WeGA-WebApp/commit/5d40748b38e9c1fed97453b2ce20cd5b4a280781)
+* get rid of norm module completely [21af8d54](https://github.com/Edirom/WeGA-WebApp/commit/21af8d541ced4f21471149ae8145ceb50ff861d4)
+* move `strip-diacritics()` to WeGA-WebApp-lib str module [46eadb84](https://github.com/Edirom/WeGA-WebApp/commit/46eadb84f5947148bdd73a6681983f4d40099ed5)
+* refactor to use eXist5 facets and fields instead of old `norm` module [f58fbbdf](https://github.com/Edirom/WeGA-WebApp/commit/f58fbbdfbb09e2bc37a196e3027d0316941cc368)
+* fix API parameter check for placeNames [1ff553cd](https://github.com/Edirom/WeGA-WebApp/commit/1ff553cd381da31e48ca20dad10604dcd82f6932)
+* move `link-to-current-app()` from core to config module [87a9ac4b](https://github.com/Edirom/WeGA-WebApp/commit/87a9ac4b4e8a430a07570e01017ddc0a2bbfd745)
+* responsive images for notatedMusic [9e715646](https://github.com/Edirom/WeGA-WebApp/commit/9e7156469d8e232ca54b204852c87fb397cf6b61)
+* add function `wega:get-doc-languages` [0275f554](https://github.com/Edirom/WeGA-WebApp/commit/0275f554c606375e4c290336b519908d2e4e08c4)
+* improve processing of nested quoted passages [139ec326](https://github.com/Edirom/WeGA-WebApp/commit/139ec3263c986f67f9db8475ea890c6b0744c6bb)
+* check for multiple values of `@target`, closes #362 [ad5c7648](https://github.com/Edirom/WeGA-WebApp/commit/ad5c76483b34ff8c2212560e4a01ead92e250dc5)
+* add language detection by Accept-Language header [f9be9487](https://github.com/Edirom/WeGA-WebApp/commit/f9be9487d8826f2b9988f97a1d63d316990df7f3)
+
+
+
 ## v4.2.0
 
 NB: The release 4.1.0 was intentionally skipped because of an unwanted pre-release of a development version which showed up as "4.1.0".
