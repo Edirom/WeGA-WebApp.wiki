@@ -1,3 +1,34 @@
+## v4.4.0
+
+Main features:
+
+* add keywords filter facet for docType "documents" [#384](https://github.com/Edirom/WeGA-WebApp/issues/384)
+* add author filter facet to documents and writings [#385](https://github.com/Edirom/WeGA-WebApp/issues/385)
+* add `/search/entity` endpoint to the API. This endpoint returns the search results for an entity's name or title.
+* support glyphs declared by the [_The Medieval Unicode Font Initiative_ (MUFI)](https://mufi.info/) [#381](https://github.com/Edirom/WeGA-WebApp/issues/381)
+
+More changes:
+
+* improve citation style for books with volume number [ef3329c2](https://github.com/Edirom/WeGA-WebApp/commit/ef3329c26c5c9d0ff386b36cd54404530b86b23a)
+* switch order [76968561](https://github.com/Edirom/WeGA-WebApp/commit/7696856156eefb6c24c813e673ab2c2e6a54916e)
+* implement language filter (#389) [ab03aff7](https://github.com/Edirom/WeGA-WebApp/commit/ab03aff7f495255bbe220ae9164fc844aacec08f)
+* translate keywords for filter facet display [050ffa16](https://github.com/Edirom/WeGA-WebApp/commit/050ffa163e7391385393d715107cff6b27e92d44)
+* fix for wrong frequencies [55a27493](https://github.com/Edirom/WeGA-WebApp/commit/55a274935f247dbaa0a28aec18e7a525bf2d826e)
+* replace document (sub) type [97c42bbf](https://github.com/Edirom/WeGA-WebApp/commit/97c42bbff21ebf04358681fda267218e21af91c2)
+* add tei:provenance and tei:acquisition to xsl-preserve-space [ec5d5809](https://github.com/Edirom/WeGA-WebApp/commit/ec5d5809a402830f86e11b63294e9707e8d293fb)
+* loosen constraint [d6f94f08](https://github.com/Edirom/WeGA-WebApp/commit/d6f94f085d4edbdb23a29d0a0e144ad196595298)
+* remove outdated stylesheet [cc11f331](https://github.com/Edirom/WeGA-WebApp/commit/cc11f3313dec4fcec0947edccb86268067d60b8c)
+* update gitignore [088382cb](https://github.com/Edirom/WeGA-WebApp/commit/088382cb87953e18c786de4aeb55e0dc90366099)
+* remove outdated font directories [63198011](https://github.com/Edirom/WeGA-WebApp/commit/631980115876e9ce828fdbb766cae553f2fe0d9e)
+* more work on supporting sameAs references [deb2205e](https://github.com/Edirom/WeGA-WebApp/commit/deb2205e8ef30e886c18d0ad5fa31ffd14faedc3)
+* switch from Travis to GitHub actions (#383) [2ac963d4](https://github.com/Edirom/WeGA-WebApp/commit/2ac963d403798786a077466a4f33e93c75949944)
+* last piece for supporting MUFI, closing #381 [424afd62](https://github.com/Edirom/WeGA-WebApp/commit/424afd62ddd247ce8efe412f8ff58ae1c54ec9f7)
+* provide Junicode-New font #381 [44079206](https://github.com/Edirom/WeGA-WebApp/commit/44079206f10af67f9928dd0f18a82afdc058fcf3)
+* lower case some text constitutional localizations [882baefb](https://github.com/Edirom/WeGA-WebApp/commit/882baefbdc7942c7ec724be19b012bcecf073547)
+* remove dev module [615a8e40](https://github.com/Edirom/WeGA-WebApp/commit/615a8e404f3c18d77b5a24fa823cf60fca40a803)
+
+
+
 ## v4.3.0
 
 Main features:
