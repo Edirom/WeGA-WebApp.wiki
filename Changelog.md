@@ -4,6 +4,7 @@ Main features:
 
 * add keywords filter facet for docType "documents" [#384](https://github.com/Edirom/WeGA-WebApp/issues/384)
 * add author filter facet to documents and writings [#385](https://github.com/Edirom/WeGA-WebApp/issues/385)
+* add language filter facet to letters, documents, and writings [#386](https://github.com/Edirom/WeGA-WebApp/issues/386)
 * add `/search/entity` endpoint to the API. This endpoint returns the search results for an entity's name or title.
 * support glyphs declared by the [_The Medieval Unicode Font Initiative_ (MUFI)](https://mufi.info/) [#381](https://github.com/Edirom/WeGA-WebApp/issues/381)
 
@@ -11,7 +12,6 @@ More changes:
 
 * improve citation style for books with volume number [ef3329c2](https://github.com/Edirom/WeGA-WebApp/commit/ef3329c26c5c9d0ff386b36cd54404530b86b23a)
 * switch order [76968561](https://github.com/Edirom/WeGA-WebApp/commit/7696856156eefb6c24c813e673ab2c2e6a54916e)
-* implement language filter (#389) [ab03aff7](https://github.com/Edirom/WeGA-WebApp/commit/ab03aff7f495255bbe220ae9164fc844aacec08f)
 * translate keywords for filter facet display [050ffa16](https://github.com/Edirom/WeGA-WebApp/commit/050ffa163e7391385393d715107cff6b27e92d44)
 * fix for wrong frequencies [55a27493](https://github.com/Edirom/WeGA-WebApp/commit/55a274935f247dbaa0a28aec18e7a525bf2d826e)
 * replace document (sub) type [97c42bbf](https://github.com/Edirom/WeGA-WebApp/commit/97c42bbff21ebf04358681fda267218e21af91c2)
