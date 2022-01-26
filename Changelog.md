@@ -1,3 +1,48 @@
+## v4.5.0
+
+Main features:
+
+* update CMIF endpoint with Etag and Last-Modified headers [#392](https://github.com/Edirom/WeGA-WebApp/issues/392)
+* id regex patterns [#393](https://github.com/Edirom/WeGA-WebApp/pulls/393)
+* update OpenAPI to Version 3 [#397](https://github.com/Edirom/WeGA-WebApp/issues/397)
+* new API endpoints `/api/v1/repositories` and `/api/v1/repositories/items`  
+* switch to dedicated [eXist HTML Templating Library](https://github.com/eXist-db/templating) and remove dependency on eXist's "shared resources"
+
+More changes:
+
+* speed improvement [55d6f321](https://github.com/Edirom/WeGA-WebApp/commit/55d6f321f1e997c7ab1f2b7843837e2fe5e05b7d)
+* align indentation under "Text Constitution" [20cc37e2](https://github.com/Edirom/WeGA-WebApp/commit/20cc37e2e53ce369ade86bf52cd4caf2506a3b10)
+* update test xar [25dc0d36](https://github.com/Edirom/WeGA-WebApp/commit/25dc0d36060a77c6dc59fc2a7af33a0e6c7f376a)
+* update tests [670d0aa4](https://github.com/Edirom/WeGA-WebApp/commit/670d0aa445bbc6d01f6732e7abf0ba8836bee664)
+* print canonical name for relators, closes #379 [be9ebb14](https://github.com/Edirom/WeGA-WebApp/commit/be9ebb141a87e221155ac349a9ddcdbb644af177)
+* speed improvements [a1a4a1b9](https://github.com/Edirom/WeGA-WebApp/commit/a1a4a1b93243979c32ed276f13bc95759a0b6494)
+* improve index usage [6f04d191](https://github.com/Edirom/WeGA-WebApp/commit/6f04d191730656b37002e2ce8c0e239d207ac948)
+* cosmetic refactoring [b4e58a8a](https://github.com/Edirom/WeGA-WebApp/commit/b4e58a8a1c6e08ea50280e73ca993503b6d82fc0)
+* remove dependency on `wega:doc` [b45992e9](https://github.com/Edirom/WeGA-WebApp/commit/b45992e995ccfa627a413e035a39a043da93ccaa)
+* be more specific with some XPaths [2a29ea09](https://github.com/Edirom/WeGA-WebApp/commit/2a29ea09ee1bff164072d32093440a48bb55fbe5)
+* refactor Docker build [06b45068](https://github.com/Edirom/WeGA-WebApp/commit/06b450688b5ae0727872381330ec16999a0afc6a)
+* remove outdated namespace and prefix [3eff4c98](https://github.com/Edirom/WeGA-WebApp/commit/3eff4c98e0ce1beb7c926d00d8a448888ba7479a)
+* remove unnecessary js imports [cc78379a](https://github.com/Edirom/WeGA-WebApp/commit/cc78379a04c6a409d43f8d0d610e40cdb31b17a4)
+* Bump swagger-ui-dist from 3.52.5 to 4.1.3 [0278133b](https://github.com/Edirom/WeGA-WebApp/commit/0278133bff43bc7af1198dd4c6f3ae6a8116fdfc)
+* make If-Modified-Since check more robust, closes #392 [ce35f9b8](https://github.com/Edirom/WeGA-WebApp/commit/ce35f9b8cc16a9029204e037821ca9bea578eac1)
+* make our CMIF-ID persistent [36fa52b3](https://github.com/Edirom/WeGA-WebApp/commit/36fa52b35d0783721a7cdab1cce479c4e8585479)
+* tie prettydiff to version 99 [08105e24](https://github.com/Edirom/WeGA-WebApp/commit/08105e2418aafa287f4c72255408ac5f067afc11)
+* update test files xar package [34983f29](https://github.com/Edirom/WeGA-WebApp/commit/34983f296db73a338a5b4ae9dcea6b5e37ade726)
+* make prettydiff available via parameter [a3d7d14b](https://github.com/Edirom/WeGA-WebApp/commit/a3d7d14b2af747c17d4dec6f3c09dc0c3237dbca)
+* improve some spacing [bbc50c47](https://github.com/Edirom/WeGA-WebApp/commit/bbc50c47948a2318c1f88e791d7d4ab8e89a2789)
+* update templating namespace [811d996d](https://github.com/Edirom/WeGA-WebApp/commit/811d996d860e7e51649355ee76c4623fd9c3f414)
+* be explicit about minimal version [858d863a](https://github.com/Edirom/WeGA-WebApp/commit/858d863a62bb2c4380bd4216e41d402d50ca24e7)
+* switch to html-templating module [a477f992](https://github.com/Edirom/WeGA-WebApp/commit/a477f99239f3bd1ac9856a2fd7c13d5ac1190bb0)
+* base image for testing on current eXist 5.3.1 [6c6fdff9](https://github.com/Edirom/WeGA-WebApp/commit/6c6fdff9dd0ac734e6dfbd41f131f16a840128e2)
+* add datatables to dev pages [22bbeb27](https://github.com/Edirom/WeGA-WebApp/commit/22bbeb27f9d1e432a2a0033ab9a4466e6ae385e8)
+* add CORS headers [6194c0c0](https://github.com/Edirom/WeGA-WebApp/commit/6194c0c041ad0d31cd122256b604cd3820cc80de)
+* proper URL encoding for facets (part 2) [c5ea087a](https://github.com/Edirom/WeGA-WebApp/commit/c5ea087a4b45880c79d413723ec35f2e5fb5b15a)
+* add support for linking from mei:corpName and mei:title [bffd22d9](https://github.com/Edirom/WeGA-WebApp/commit/bffd22d9e350729b6830f4fe236c6c987e996f82)
+* extend caching period to 5 minutes [3d557883](https://github.com/Edirom/WeGA-WebApp/commit/3d5578832abc29a1ab2227a3db57169157c79364)
+* Bump jquery-ui from 1.12.1 to 1.13.0 [68806981](https://github.com/Edirom/WeGA-WebApp/commit/6880698174a844e507d551df85b1b55726e1545d)
+
+
+
 ## v4.4.0
 
 Main features:
