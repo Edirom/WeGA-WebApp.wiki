@@ -1,3 +1,50 @@
+## v4.6.0
+
+Main features
+
+* add new page "team" by @peterstadler in https://github.com/Edirom/WeGA-WebApp/pull/415
+* improve cmif-export by @peterstadler in https://github.com/Edirom/WeGA-WebApp/pull/412
+* convert openapi description to yaml  by @peterstadler in https://github.com/Edirom/WeGA-WebApp/pull/418
+* introduce user setting switches by @peterstadler in https://github.com/Edirom/WeGA-WebApp/pull/419
+* introduce new filter "workTitle" by @peterstadler in https://github.com/Edirom/WeGA-WebApp/pull/421
+* support HEAD method for html output by @peterstadler in https://github.com/Edirom/WeGA-WebApp/pull/424
+* improve processing of tei:damage by @peterstadler in https://github.com/Edirom/WeGA-WebApp/pull/425
+* add `CITATION.cff` file to the repository
+
+More changes
+
+* disable DE link, closes #390 [70d48780](https://github.com/Edirom/WeGA-WebApp/commit/70d4878074f3e096d08bdde4f4bf0fa40d6e5bd7)
+* move datatables js to only where it's needed [21b3e171](https://github.com/Edirom/WeGA-WebApp/commit/21b3e171a2e13b351eb80c0d3ad6cb100842a5c1)
+* enforce standard styling for note markers [9ac5e056](https://github.com/Edirom/WeGA-WebApp/commit/9ac5e056aa996f407e72caf32581f5d88fc3b213)
+* update footer links [9cd85145](https://github.com/Edirom/WeGA-WebApp/commit/9cd8514567706a211c6404a9db1490919cce833a)
+* introduce new filter "workTitle" [c584dede](https://github.com/Edirom/WeGA-WebApp/commit/c584dede192562ae94a42e569dc3058114d9b3cf)
+* read defaults from openapi spec [ec440b72](https://github.com/Edirom/WeGA-WebApp/commit/ec440b726df6ef698302bbc2058693020793105b)
+* align get/set of "line-wrap" [f1d9a711](https://github.com/Edirom/WeGA-WebApp/commit/f1d9a71124c56c0c517a99960708bfd08b255de4)
+* update preferences by POSTing changes to the API endpoint [02910cc8](https://github.com/Edirom/WeGA-WebApp/commit/02910cc891ceb0580e05f92e02d702339255770e)
+* add openapi specs [a9dd7312](https://github.com/Edirom/WeGA-WebApp/commit/a9dd7312e1e13ec791c04711f789a78ec2d96791)
+* add setter and getter functions for user prefs [5c85bfdb](https://github.com/Edirom/WeGA-WebApp/commit/5c85bfdbe667c8aec70dea1922da9d6ca39b7b5e)
+* add javascript and translations [50ca926c](https://github.com/Edirom/WeGA-WebApp/commit/50ca926c8abd6bd0eb3fa1aad66258033527f9a4)
+* convert openapi description to yaml [95fa4e74](https://github.com/Edirom/WeGA-WebApp/commit/95fa4e749e1d7b4a4b7d0f70f4bde75196afcdf5)
+* Bump terser from 4.8.0 to 4.8.1 [1f474611](https://github.com/Edirom/WeGA-WebApp/commit/1f474611ca5689b1d1a4cd7130ef99732ccbe0b6)
+* suppress id for multiple participants [5a09a33e](https://github.com/Edirom/WeGA-WebApp/commit/5a09a33e9993930a2484df76125a75dc506e233a)
+* map all senders/addressees to persName [97287cae](https://github.com/Edirom/WeGA-WebApp/commit/97287cae7877407e21b7c90063f8ed51ae73e7dc)
+* Bump moment from 2.29.3 to 2.29.4 [bc45e174](https://github.com/Edirom/WeGA-WebApp/commit/bc45e1745b592746a77bd7abaa6c6ef7f1c8a471)
+* Bump jquery-ui from 1.13.1 to 1.13.2 [5cdf7070](https://github.com/Edirom/WeGA-WebApp/commit/5cdf7070ba9592d1bc9deb2add37588c4a997aee)
+* fix relative link to include the language path segment, fixes #411 [5071c73a](https://github.com/Edirom/WeGA-WebApp/commit/5071c73a192cbf9149d570f5ff361c6a60d639fe)
+* yarn upgrade [54dfb4c7](https://github.com/Edirom/WeGA-WebApp/commit/54dfb4c75b5a7e70a6472217971e408405055505)
+* add prefix for author sigla #407 [408af7fb](https://github.com/Edirom/WeGA-WebApp/commit/408af7fb15cdcf62ac7da50221b2ea2dee7715ef)
+* try to employ more gender neutral wording, part 2 [2d8c11ff](https://github.com/Edirom/WeGA-WebApp/commit/2d8c11fff648eb52028e01ef6337d221652fe20b)
+* Bump moment from 2.29.1 to 2.29.2 [9e8b0e8e](https://github.com/Edirom/WeGA-WebApp/commit/9e8b0e8e87dd455d5c9934bc7f4bd69463927f1a)
+* fix order of carousel-indicators [f67ac23c](https://github.com/Edirom/WeGA-WebApp/commit/f67ac23c461f0c79dd962608362df4aadab5fe13)
+* fix color of carousel controls [d0bdbf93](https://github.com/Edirom/WeGA-WebApp/commit/d0bdbf93cdc39a8eeca46ed3c614adf73acd0078)
+* be not so picky about generated refs [6339c72e](https://github.com/Edirom/WeGA-WebApp/commit/6339c72e99b7003e16af622c71cb086830185282)
+* switch to eXist6 for testing [bb7a2de6](https://github.com/Edirom/WeGA-WebApp/commit/bb7a2de65eccc1cfcc71324ce5166302e47fa56f)
+* try to employ more gender neutral wording [e61b9773](https://github.com/Edirom/WeGA-WebApp/commit/e61b97734ee006515a2237c41bdcc2c854885051)
+* add search for alternative identifiers [7eff26a5](https://github.com/Edirom/WeGA-WebApp/commit/7eff26a56f38b3add2233b3a6e906886b2a19307)
+* add API support for Wikidata Q-Identifier [9df31444](https://github.com/Edirom/WeGA-WebApp/commit/9df3144455eac78536502b34f869d7930bce5d9f)
+* merge composer and author into one facet, closes #400 [0ac6b496](https://github.com/Edirom/WeGA-WebApp/commit/0ac6b496e360c2da030790cefdad87dc1650a750)
+
+
 ## v4.5.0
 
 Main features:
