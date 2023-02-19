@@ -1,6 +1,49 @@
+## v4.7.0
+
+Main features:
+
+* update FontAwesome from v4 to v6 [PR 437](https://github.com/Edirom/WeGA-WebApp/pull/437)
+* improve display of places [PR 433](https://github.com/Edirom/WeGA-WebApp/pull/433)
+
+More changes:
+
+* add referrer meta tag to page template [908a2ec9](https://github.com/Edirom/WeGA-WebApp/commit/908a2ec9699100d97ac7085b48f40f4d7ff12831)
+* update top nav, closes #431 [cb821c44](https://github.com/Edirom/WeGA-WebApp/commit/cb821c44a55fb2c5260816c7d77ffc18170c47fe)
+* fix computation of external and internal facsimiles [c9a50ff5](https://github.com/Edirom/WeGA-WebApp/commit/c9a50ff566b3a276fac1de56ef1c6df11eee1d66)
+* update function signature [30e5e2ee](https://github.com/Edirom/WeGA-WebApp/commit/30e5e2ee5446d6aadb17a32cc7ed1f45721fb5c1)
+* fix icons [6fe4ddd9](https://github.com/Edirom/WeGA-WebApp/commit/6fe4ddd9f1534eb666b76187daa131a4c164141c)
+* replace exist idiosyncrasies with spec compliant format [6bb9cbcc](https://github.com/Edirom/WeGA-WebApp/commit/6bb9cbcc46c6f6a3cb437fde5cdf95dc9c157425)
+* Merge pull request #437 from Edirom/update-fontawesome [91dadcfe](https://github.com/Edirom/WeGA-WebApp/commit/91dadcfec5f4f9fe9904688e22f88ae9a96902c2)
+* add regular font and add font-weight where needed [0c9397e2](https://github.com/Edirom/WeGA-WebApp/commit/0c9397e2c4cca9d3293300c0735608f3126bbfe9)
+* fixes some conditionals [e3a4780e](https://github.com/Edirom/WeGA-WebApp/commit/e3a4780eeae92464e7bc6fae1c9b62d2f3c8efe1)
+* even better workaround for #436 [94d0c22d](https://github.com/Edirom/WeGA-WebApp/commit/94d0c22d011722bc760473178713baca5a21a3a2)
+* workaround for #436 [d9c84c66](https://github.com/Edirom/WeGA-WebApp/commit/d9c84c665e950396aaa261d4f10effeeed712ea9)
+* wrap division operator in a `calc()` [ea11da8e](https://github.com/Edirom/WeGA-WebApp/commit/ea11da8ea8f6c9c0c358b8f59d3d8b426c03ab4c)
+* enforce return type of `label-facets` [b53a9935](https://github.com/Edirom/WeGA-WebApp/commit/b53a99356f9dcfb8fe5a3ca6c22d7fe0e83b5a32)
+* css adjustments [7639f548](https://github.com/Edirom/WeGA-WebApp/commit/7639f548e3c522a0aeaac4b31169378cd4fb722b)
+* remove duplicate combinator [5f5be210](https://github.com/Edirom/WeGA-WebApp/commit/5f5be2104dbc51d4d34168b5cb765d6f0ccc5ebc)
+* fix function call [f43bd604](https://github.com/Edirom/WeGA-WebApp/commit/f43bd604713e581f462a65e85aa2013fad959285)
+* refactor fetching of Wikipedia articles [5985d94b](https://github.com/Edirom/WeGA-WebApp/commit/5985d94b0a4abc39bc763d9b305fd99ee46591ff)
+* refactor `er:grabExternalResource#4` [e01b8739](https://github.com/Edirom/WeGA-WebApp/commit/e01b8739839ec311cce421340b58fbf794786691)
+* add Geonames feature class 'R' and update other [3aae8099](https://github.com/Edirom/WeGA-WebApp/commit/3aae8099cbd45a2a9244ca87a98a2a3dc5585652)
+* support local images for places [b7df5b59](https://github.com/Edirom/WeGA-WebApp/commit/b7df5b599819ff4658f56f69d77e0dab7b551e95)
+* properly use `$useCache` parameter [679bfeda](https://github.com/Edirom/WeGA-WebApp/commit/679bfedaebb745aadde9a3660ad4bb81fc378dbb)
+* connect to Bildindex der Kunst und Architektur [88334842](https://github.com/Edirom/WeGA-WebApp/commit/8833484251b2ba0381db3916bb3ec0ffe9a216ee)
+* include settlement info in place preview [088fe0d2](https://github.com/Edirom/WeGA-WebApp/commit/088fe0d2c1697794e53f13ab068aac040313539f)
+* add category (geonamesFeatureCode) to place preview [bdc4aab2](https://github.com/Edirom/WeGA-WebApp/commit/bdc4aab2aaafb0196448bcfb1d333e03fc8a86c5)
+* make placeNames clickable [b004eb28](https://github.com/Edirom/WeGA-WebApp/commit/b004eb2832b7074d6e0d990258391d78ae3d7574)
+* output notes on places [a7afb8a4](https://github.com/Edirom/WeGA-WebApp/commit/a7afb8a41813cc46acb7a9c36a2cebfc42251719)
+* output "residences" and "geonamesFeatureCode" [7851ed30](https://github.com/Edirom/WeGA-WebApp/commit/7851ed305337552c5dac4128979b1a30ba254ef5)
+* add facet for geonamesFeatureClass [d96133b3](https://github.com/Edirom/WeGA-WebApp/commit/d96133b3822251f07a996545c79f5c4a3735b151)
+* improve css for slim preview images [8f737391](https://github.com/Edirom/WeGA-WebApp/commit/8f73739125facc0080b6fa3580b3278e9d116811)
+* abbreviate long word form [2c83a09e](https://github.com/Edirom/WeGA-WebApp/commit/2c83a09ec1369cc43276fa94b7a51027a5d78909)
+* update GitHub actions [876138d3](https://github.com/Edirom/WeGA-WebApp/commit/876138d30ec3a47cbc97dff41c070e4583961611)
+* update some citation references [7feadd16](https://github.com/Edirom/WeGA-WebApp/commit/7feadd1631a3ec3a34e53bfe83f9eeec720c92a6)
+
+
 ## v4.6.0
 
-Main features
+Main features:
 
 * add new page "team" by @peterstadler in https://github.com/Edirom/WeGA-WebApp/pull/415
 * improve cmif-export by @peterstadler in https://github.com/Edirom/WeGA-WebApp/pull/412
@@ -11,7 +54,7 @@ Main features
 * improve processing of tei:damage by @peterstadler in https://github.com/Edirom/WeGA-WebApp/pull/425
 * add `CITATION.cff` file to the repository
 
-More changes
+More changes:
 
 * disable DE link, closes #390 [70d48780](https://github.com/Edirom/WeGA-WebApp/commit/70d4878074f3e096d08bdde4f4bf0fa40d6e5bd7)
 * move datatables js to only where it's needed [21b3e171](https://github.com/Edirom/WeGA-WebApp/commit/21b3e171a2e13b351eb80c0d3ad6cb100842a5c1)
