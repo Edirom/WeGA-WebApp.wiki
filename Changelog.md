@@ -4,6 +4,7 @@ Main features:
 
 * Add dedicated page for special publications [PR 442](https://github.com/Edirom/WeGA-WebApp/pull/442)
 * employ Mirador as facsimile viewer [PR 443](https://github.com/Edirom/WeGA-WebApp/pull/443)
+* add support for draft version of CMIF v2 [#439](https://github.com/Edirom/WeGA-WebApp/issues/439)
 
 
 More changes:
