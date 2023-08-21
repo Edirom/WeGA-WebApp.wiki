@@ -1,3 +1,34 @@
+## v4.8.0
+
+Main features:
+
+* Add dedicated page for special publications [PR 442](https://github.com/Edirom/WeGA-WebApp/pull/442)
+* employ Mirador as facsimile viewer [PR 443](https://github.com/Edirom/WeGA-WebApp/pull/443)
+
+
+More changes:
+
+* add some role=button [bfdf65e0](https://github.com/Edirom/WeGA-WebApp/commit/bfdf65e05a3d163ddddf47133dbbf114603fad88)
+* drive collapsibles by html [a29a9656](https://github.com/Edirom/WeGA-WebApp/commit/a29a9656b9088a3884a9f27c6bb76ac5baeede1d)
+* showZoomControls per default [0bdd3043](https://github.com/Edirom/WeGA-WebApp/commit/0bdd3043304a06706cfda136026f6720212fbd46)
+* support IIIF facsimiles for diaries [62d96bc1](https://github.com/Edirom/WeGA-WebApp/commit/62d96bc1640286c96a2c3af10dce04e9b5a1192f)
+* set "single" as default view [00ad5645](https://github.com/Edirom/WeGA-WebApp/commit/00ad5645110f2362d73a25f2052499c80c5b3622)
+* redo top nav for special publications [7d650e44](https://github.com/Edirom/WeGA-WebApp/commit/7d650e44d0d66070686d30bf14d9ee374f2be199)
+* fix for nested figures [4b70bc84](https://github.com/Edirom/WeGA-WebApp/commit/4b70bc84bd8c4890877c22753f7a63295a837895)
+* update img:wikipedia-images#2 [3102f56c](https://github.com/Edirom/WeGA-WebApp/commit/3102f56cecf866a7138f6dc5a4a3e98f63490886)
+* update for Wikipedia text change [249262f8](https://github.com/Edirom/WeGA-WebApp/commit/249262f86aa817ad5f4064eaf45ab7c9edae769e)
+* change tei:history for diaries [ea4f6c78](https://github.com/Edirom/WeGA-WebApp/commit/ea4f6c78d8d33c05097ef44d7b60eb8cf1fe5c29)
+* Update history and respStmt for diaries [419341a2](https://github.com/Edirom/WeGA-WebApp/commit/419341a2d75aaa10688d7b118112ea6cc2e00584)
+* add Houghton Library Harvard to facsimileGreenList [ac984a83](https://github.com/Edirom/WeGA-WebApp/commit/ac984a8316b51f1c6aa33ef62dd782b1ba7180e8)
+* switch base image for builder to node:18-bullseye [48773807](https://github.com/Edirom/WeGA-WebApp/commit/48773807188564c9425c9034e07df06673b8ba0e)
+* add extension for CMIF v2 #439 [b14f721c](https://github.com/Edirom/WeGA-WebApp/commit/b14f721c73df0bf22b729a7b28c9c84e80590b8f)
+* update CMIF identifier, closes #440 [f1b25a12](https://github.com/Edirom/WeGA-WebApp/commit/f1b25a12861a00dd104e311019bd786a772a7790)
+* rename correspDesc.xql to cmif.xql [16244792](https://github.com/Edirom/WeGA-WebApp/commit/16244792f846ee9e7f3fbdce3de172596ac29648)
+* add new function query:group-collection-by-facsimiles [f434358e](https://github.com/Edirom/WeGA-WebApp/commit/f434358e9468289c0a3a185d8dfdc52389c82ee8)
+* fix variable type [a73bc750](https://github.com/Edirom/WeGA-WebApp/commit/a73bc750061798828c8f81fa49c452dc40e15855)
+* explicitly request "info.json" for images [5fdab853](https://github.com/Edirom/WeGA-WebApp/commit/5fdab853376792e8899dfc8242e7251daf836ce3)
+
+
 ## v4.7.0
 
 Main features:
