@@ -1,3 +1,43 @@
+## v4.9.0
+
+Main features:
+
+* replace external Beacon service [#451](https://github.com/Edirom/WeGA-WebApp/issues/451)
+* update csLink to version v2 [#450](https://github.com/Edirom/WeGA-WebApp/issues/450)
+
+More changes:
+
+* check summaries for works and persons, too [1bb2e80e](https://github.com/Edirom/WeGA-WebApp/commit/1bb2e80e4d0b1cf332c31c28689c113370b28f06)
+* comment out GND Beacon tab for works [933231e7](https://github.com/Edirom/WeGA-WebApp/commit/933231e71e386df37d50f99a7fca24b8a6f82111)
+* implements #445 [c1dda2dd](https://github.com/Edirom/WeGA-WebApp/commit/c1dda2dda1bf5ee4930f03448f5f95c998e84e4e)
+* add image support for different themes [9ecafed6](https://github.com/Edirom/WeGA-WebApp/commit/9ecafed68f0337a95485a26b5d4caf70ac9db00f)
+* fix xpath for updated GND RDF [cba62960](https://github.com/Edirom/WeGA-WebApp/commit/cba62960577231e268a596225d22a14a35d72a2c)
+* update image description [424af432](https://github.com/Edirom/WeGA-WebApp/commit/424af432c6168c97bfc368576388179d84d26567)
+* update logo png [8bbbd671](https://github.com/Edirom/WeGA-WebApp/commit/8bbbd67164b55561e4d293321cbd4cf955a79a22)
+* update URL for organization [ccd16a6c](https://github.com/Edirom/WeGA-WebApp/commit/ccd16a6c247845be5e1c4bf58179b345451146b8)
+* switch to svg logo [7baaecd9](https://github.com/Edirom/WeGA-WebApp/commit/7baaecd978aee1d764f51c537a213da59205e774)
+* reduce logo size [08978cec](https://github.com/Edirom/WeGA-WebApp/commit/08978cecfb3c8b96588bbbd29021140065e2c222)
+* switch permalink scheme to https [d9c2aa90](https://github.com/Edirom/WeGA-WebApp/commit/d9c2aa900900ca2a70c0f546f9291f01faa3ebee)
+* update logos [6e69f285](https://github.com/Edirom/WeGA-WebApp/commit/6e69f2859ee600b7ef5c724e3d1330f0f53fcba4)
+* suppress counter for biblioNotes [318d9acc](https://github.com/Edirom/WeGA-WebApp/commit/318d9acc259dc4e25d2ad2845be06da029cd1867)
+* provide class and translation [ee0e3970](https://github.com/Edirom/WeGA-WebApp/commit/ee0e3970a291b6666e8b59475fd216252012d4bf)
+* make HTML content accessible [6defa377](https://github.com/Edirom/WeGA-WebApp/commit/6defa3778c9ff43feea724677ec1b54eb179ebf4)
+* provide placeholder image for empty image URLs, closes #435 [9f1a23ad](https://github.com/Edirom/WeGA-WebApp/commit/9f1a23ad8d6da0c83756d047f2e7ef16eb2bec86)
+* update styling for iconography [dec82ebf](https://github.com/Edirom/WeGA-WebApp/commit/dec82ebfd52abf6a1b114cfa3aef3cc7aaa7869f)
+* move iconography HTML to separate file [2e77aba0](https://github.com/Edirom/WeGA-WebApp/commit/2e77aba0a43eca9fafb8ade3f38b25ae5f0b1235)
+* trigger page reload, fixes #202 [5bdd4891](https://github.com/Edirom/WeGA-WebApp/commit/5bdd4891c31a41c300d8da759de4bdc03b4169c0)
+* add alt attribute for img tag [c4b5d628](https://github.com/Edirom/WeGA-WebApp/commit/c4b5d62837e5c52bfbc3789850c1ce5c01cb8a27)
+* remove log output switch [37c1de45](https://github.com/Edirom/WeGA-WebApp/commit/37c1de45eeacfc8912b0d02855b394293f98645b)
+* create dereferenced openapi bundle [83b52acf](https://github.com/Edirom/WeGA-WebApp/commit/83b52acff533a8803b695819de6001d6e1d413ec)
+* replace deprecated apidevtools/swagger-cli with redocly/cli [8d85ffb2](https://github.com/Edirom/WeGA-WebApp/commit/8d85ffb2a965d442d0193381f41717d35f0ca2c7)
+* display table head above table, closes #441 [9b26e095](https://github.com/Edirom/WeGA-WebApp/commit/9b26e09574d606a0a6baf2c7e92053603352b488)
+* add `$useCache` parameter [a46beefc](https://github.com/Edirom/WeGA-WebApp/commit/a46beefc31ad8085f40e4296e37b0a38d1dddc52)
+* use default languages from config module [de439102](https://github.com/Edirom/WeGA-WebApp/commit/de43910210e0ecb856c5abc1a2529e449a8d8196)
+* refactor code to use dedicated cache module [25e08b12](https://github.com/Edirom/WeGA-WebApp/commit/25e08b12a7d7c7a82e5b0939805704cb38b4c097)
+* replace local namespace prefix [a3cbd725](https://github.com/Edirom/WeGA-WebApp/commit/a3cbd725d198b65b98dc703abc7b00d49fdd6b93)
+* replace deprecated serialization options [a0e0c6b2](https://github.com/Edirom/WeGA-WebApp/commit/a0e0c6b2c6e6231098d2e00b6e0b06b0583897d6)
+
+
 ## v4.8.0
 
 Main features:
