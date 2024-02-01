@@ -7,6 +7,8 @@ Main features:
 
 More changes:
 
+* update base image for build stage [73c98b00](https://github.com/Edirom/WeGA-WebApp/commit/73c98b00c024c4d690efb7b8e1db318e76f4c4ab)
+* update GitHub actions [934079aa](https://github.com/Edirom/WeGA-WebApp/commit/934079aa263d8b3d6b87686b4ad20f37c8488bb2)
 * rewrite xpath to fix strange issue where 0 results would be returned if another filter facet was applied next to "occupation" for orgs. [9732ade9](https://github.com/Edirom/WeGA-WebApp/commit/9732ade90f99eae0342174bd5476add752efa36d)
 * check summaries for works and persons, too [1bb2e80e](https://github.com/Edirom/WeGA-WebApp/commit/1bb2e80e4d0b1cf332c31c28689c113370b28f06)
 * comment out GND Beacon tab for works [933231e7](https://github.com/Edirom/WeGA-WebApp/commit/933231e71e386df37d50f99a7fca24b8a6f82111)
