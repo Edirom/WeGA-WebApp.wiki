@@ -7,6 +7,7 @@ Main features:
 
 More changes:
 
+* rewrite xpath to fix strange issue where 0 results would be returned if another filter facet was applied next to "occupation" for orgs. [9732ade9](https://github.com/Edirom/WeGA-WebApp/commit/9732ade90f99eae0342174bd5476add752efa36d)
 * check summaries for works and persons, too [1bb2e80e](https://github.com/Edirom/WeGA-WebApp/commit/1bb2e80e4d0b1cf332c31c28689c113370b28f06)
 * comment out GND Beacon tab for works [933231e7](https://github.com/Edirom/WeGA-WebApp/commit/933231e71e386df37d50f99a7fca24b8a6f82111)
 * implements #445 [c1dda2dd](https://github.com/Edirom/WeGA-WebApp/commit/c1dda2dda1bf5ee4930f03448f5f95c998e84e4e)
