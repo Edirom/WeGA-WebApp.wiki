@@ -1,3 +1,64 @@
+## v4.11.0
+
+Main features:
+
+* some improvements to the rendering of bibliographic objects
+
+More changes:
+
+* process multiple editors as "dens." #470 [3ee23688](https://github.com/Edirom/WeGA-WebApp/commit/3ee236889ad4aacd6921e93287ae23683bb08bd4)
+* process editors as "dies." #470 [32a395ec](https://github.com/Edirom/WeGA-WebApp/commit/32a395ec758026b437652a79a511a3be6ca5ce8b)
+* fix conditional [7825a338](https://github.com/Edirom/WeGA-WebApp/commit/7825a338e531fbb7fa5145b014b760ae22b15771)
+* add dedicated function `bibl:edited-by#2` [1602ea37](https://github.com/Edirom/WeGA-WebApp/commit/1602ea379fcb340ebe27c5c78f11da5ba6ab5485)
+* fix missing orgName [0f2b52c9](https://github.com/Edirom/WeGA-WebApp/commit/0f2b52c993791585ab736d08208f5d99a857f6d4)
+* allow title attribute to be removed [0063c0c1](https://github.com/Edirom/WeGA-WebApp/commit/0063c0c173709beb64d482ebe836ed32df14f10b)
+* constrain `$docsAuthor` to "real" others [8c1f9f35](https://github.com/Edirom/WeGA-WebApp/commit/8c1f9f358fa046a1d3a7009923be6f6e8b9a8a7d)
+* add case "WeGA" to processing of `<idno>` [f49ff0ce](https://github.com/Edirom/WeGA-WebApp/commit/f49ff0cea48c2c44042840632edd00eb5e2f52c3)
+* output idno information [19778881](https://github.com/Edirom/WeGA-WebApp/commit/197788817cb37846544b0ff9c2a97c5d8853f81f)
+* fix xml structure [721c6225](https://github.com/Edirom/WeGA-WebApp/commit/721c62257e4101260c7fa8906b91226aaeb46837)
+* add initial tests for rendering of bibliography entries [36a87799](https://github.com/Edirom/WeGA-WebApp/commit/36a87799375fdfcc537eaa342ef11270d5952cbf)
+* set nested hi within titles in normal font shape [166d25f3](https://github.com/Edirom/WeGA-WebApp/commit/166d25f335801be56ba6c0d7c786f1a927bea895)
+* output edition [f2dc3b5e](https://github.com/Edirom/WeGA-WebApp/commit/f2dc3b5e46a2e4e574ec063ef337dffde5c8eb8b)
+* process rendering information from biblScope, closes #460 [a1b526d9](https://github.com/Edirom/WeGA-WebApp/commit/a1b526d9e2b165e171e67acede3a2fd45d0f9400)
+* add function bibl:print-single-biblScope-unit#3 [01cac40e](https://github.com/Edirom/WeGA-WebApp/commit/01cac40e2c5da90092e907e54f69313b8eb7d13b)
+* add function bibl:normalize-hyphen#1 [df2b139c](https://github.com/Edirom/WeGA-WebApp/commit/df2b139ce6b1678d7e01d0a5104903562804a781)
+* update WeGA Mirador [b2d542aa](https://github.com/Edirom/WeGA-WebApp/commit/b2d542aaae91c87059378251ac1c5bdceb9dd242)
+* explicitly flatten to atomic type [4bb9a76f](https://github.com/Edirom/WeGA-WebApp/commit/4bb9a76fa8702cd20e900f699e5d07abeab9c748)
+
+
+## v4.10.0
+
+Dedicated release commemorating Frank Ziegler's 60th birthday.
+
+* add some margin and max-height for figure.align-horizontally [3b7f03ef](https://github.com/Edirom/WeGA-WebApp/commit/3b7f03ef588e1a7bd5a7ae59f48d3b31f9714223)
+* only add data-title if an n-attribute is present [6e407353](https://github.com/Edirom/WeGA-WebApp/commit/6e407353d55890b8162077738d51fe6dade2db5c)
+* add flatten rule for data-ref attribute [ba8957a1](https://github.com/Edirom/WeGA-WebApp/commit/ba8957a16fa6e20793a71f5cc59cf1977a4ccb7e)
+* fix class output [82f5d176](https://github.com/Edirom/WeGA-WebApp/commit/82f5d176bb69350c78947b82ce35ebafc0e08b1c)
+* fix footnote marker [a87168f2](https://github.com/Edirom/WeGA-WebApp/commit/a87168f2ad923f339682c5b02a2f94d05f40c54c)
+* replace position-function [76a7330c](https://github.com/Edirom/WeGA-WebApp/commit/76a7330c6d1bde938bf233ca8d7a9856ef055b02)
+* add support for automatically numbered footnotes [8a36d79c](https://github.com/Edirom/WeGA-WebApp/commit/8a36d79c66db237e3028735b07d421986843a4ff)
+* add new functions [1cef1863](https://github.com/Edirom/WeGA-WebApp/commit/1cef1863cbc2e101aea3adb3e582927b66c68000)
+* check for xml:lang [c8cc57ec](https://github.com/Edirom/WeGA-WebApp/commit/c8cc57ece5a509679d0edba6577208452317e64e)
+* treat notatedMusic a bit different [a877c4db](https://github.com/Edirom/WeGA-WebApp/commit/a877c4db3202589fbd4af8d76a71dc4e056648a0)
+* inline graphics will be transformed to html:spans [a02c69cb](https://github.com/Edirom/WeGA-WebApp/commit/a02c69cba8b8c95bb388941b517f66e503953cba)
+* improve CSS for figures [337b96c5](https://github.com/Edirom/WeGA-WebApp/commit/337b96c54e82077ce2ac157aa1e9aa57a1336871)
+* move figures out of p elements [c51c85a5](https://github.com/Edirom/WeGA-WebApp/commit/c51c85a53173e7b51d32d708d7e8751731c7d696)
+* adjust CSS for figures [1f07868d](https://github.com/Edirom/WeGA-WebApp/commit/1f07868dddcdc2cc1d31b8835fff1092f93298b6)
+* add more size options for graphics [68a3a269](https://github.com/Edirom/WeGA-WebApp/commit/68a3a269f23fdd60a92cd842b36073c607ae63ae)
+* do not check for exact match [90d5e156](https://github.com/Edirom/WeGA-WebApp/commit/90d5e156a03ef9210d4bfb5a44ed7be4dda9d5b5)
+* fix ordering of items in generated guidelines [1eeae172](https://github.com/Edirom/WeGA-WebApp/commit/1eeae17244dd9f80f7cbd3c1528a81815f011e9f)
+
+
+## v4.9.1
+
+Hot fix release which fixes an issue with Wikipedia images and the csLink widget.
+(By deactivating the widget due to incompatibilities, see [#453](https://github.com/Edirom/WeGA-WebApp/issues/453))
+
+* deactivate csLink widget [ab8bd860](https://github.com/Edirom/WeGA-WebApp/commit/ab8bd860d4a0183b502c0201705552d1fa20ef43)
+* support wega iconography images for orgs [cb93e79c](https://github.com/Edirom/WeGA-WebApp/commit/cb93e79cf06d921f863efe91d63f0b541d6b58ba)
+* fix IIIF resource id for Wikipedia images [3a0111db](https://github.com/Edirom/WeGA-WebApp/commit/3a0111dbea4b97d03b3d37c892291652441aa0d9)
+
+
 ## v4.9.0
 
 Main features:
