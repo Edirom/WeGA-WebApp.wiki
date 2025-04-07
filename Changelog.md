@@ -1,3 +1,43 @@
+## v4.12.0
+
+Main features:
+
+* add `/documents/otd` API endpoint and rework the on-this-day widget on 
+  the landing page [#587](https://github.com/Edirom/WeGA-WebApp/pull/487)
+* improve CMIF conformance [#483](https://github.com/Edirom/WeGA-WebApp/pull/483)
+
+More changes:
+
+* avoid column breaks within otd entries [553b267fb](https://github.com/Edirom/WeGA-WebApp/commit/553b267fba344ee69d5c583991699130c9f3eb13)
+* Specify only one license [28a04482a](https://github.com/Edirom/WeGA-WebApp/commit/28a04482a301e3c199c4152c46bdd6d0c5c0f184)
+* constrain correspActions [457a68a8d](https://github.com/Edirom/WeGA-WebApp/commit/457a68a8dc15b167d4b68d92cb8cee841e42af41)
+* add otdTeaser along with other updates [82b24c778](https://github.com/Edirom/WeGA-WebApp/commit/82b24c778589359b180c0c46e4e8debba9b4cdb9)
+* process tei choice elements [1343c5f77](https://github.com/Edirom/WeGA-WebApp/commit/1343c5f77768210194526108ee0b05faae6244e2)
+* rework otd widget on index page [a4a5721c7](https://github.com/Edirom/WeGA-WebApp/commit/a4a5721c715d6d7474d69860c91b9c66d6cd0896)
+* exclude workNames within notes [cc84348c9](https://github.com/Edirom/WeGA-WebApp/commit/cc84348c9f538e2aacfaa4efedce852f0920a3db)
+* some refactoring and improvements [1a2e77eda](https://github.com/Edirom/WeGA-WebApp/commit/1a2e77eda10bd9250617ebed3935273142f3e35d)
+* add relations to events [ba0af20a8](https://github.com/Edirom/WeGA-WebApp/commit/ba0af20a8748d98492abea01dec1b83a1c575649)
+* make use of model composition [146dd3747](https://github.com/Edirom/WeGA-WebApp/commit/146dd3747ae9451b96c810677b8d0db851d1977e)
+* introduce new events [0662590b5](https://github.com/Edirom/WeGA-WebApp/commit/0662590b54621dc640df33ed3b060b290c78aa41)
+* add new otdEvent types [adda2177f](https://github.com/Edirom/WeGA-WebApp/commit/adda2177f4ced16a4bd87e81dc7c324970e68ac2)
+* fix reference to response schema [ccca0893d](https://github.com/Edirom/WeGA-WebApp/commit/ccca0893d1cb6976293c29a6addbabf978736dc6)
+* output only dates less or equal the provided date [e7c0d57df](https://github.com/Edirom/WeGA-WebApp/commit/e7c0d57dff614810db8a3120ddd6ca6e3b4601cd)
+* add jubilee and persons query [5dc97b88d](https://github.com/Edirom/WeGA-WebApp/commit/5dc97b88d071b6d9c37747892f8e16a7358fff49)
+* create dedicated API endpoint for on-this-day [8ee98e8a4](https://github.com/Edirom/WeGA-WebApp/commit/8ee98e8a46dfb833107ac0e528fc96f4688b6b46)
+* fix sort issue of unpublished material [90d146e49](https://github.com/Edirom/WeGA-WebApp/commit/90d146e495ab83319b7ea65b3f90bcdc0abc22d2)
+* fix addition of currency symbols [77db545e8](https://github.com/Edirom/WeGA-WebApp/commit/77db545e88fda4fc1961b3159092a99b66e9cd73)
+* fix date slider [ab7677ff7](https://github.com/Edirom/WeGA-WebApp/commit/ab7677ff7a2b87ec270341f169df61274436558b)
+* fix function to cope with multiple values [9dfc5be52](https://github.com/Edirom/WeGA-WebApp/commit/9dfc5be526c0c2d22f7f7480b2384902ebf4bd5c)
+* fix function call [58236de29](https://github.com/Edirom/WeGA-WebApp/commit/58236de2924f2ad23eb3456c0b38142b4120b9d7)
+* add styling for address within closer [5279c2ba9](https://github.com/Edirom/WeGA-WebApp/commit/5279c2ba9904d41deeeb3b4e2365e2862538e62e)
+* replace deprecated label [a5ee38b48](https://github.com/Edirom/WeGA-WebApp/commit/a5ee38b48b1a93c2eb00c89391515a31f416b0cb)
+* update JVM options for JRE 17 [090ca988c](https://github.com/Edirom/WeGA-WebApp/commit/090ca988c75dd3ccca126ad9b861ef2494394da8)
+* suppress empty dates in the CMIF output [d619c96ff](https://github.com/Edirom/WeGA-WebApp/commit/d619c96ff8d38c7988e4ab734df8460923185d9f)
+* add xquery documentation [2daba5bb6](https://github.com/Edirom/WeGA-WebApp/commit/2daba5bb653a63970ee849af632c4e0d5e1c613c)
+* Create dependabot action [69228931c](https://github.com/Edirom/WeGA-WebApp/commit/69228931c5f581fa4e6607128f992b2a7bbbd241)
+* avoid fail due to missing param value [28a960a91](https://github.com/Edirom/WeGA-WebApp/commit/28a960a91e754689287312f9a3691311110a5e1f)
+
+
 ## v4.11.0
 
 Main features:
