@@ -1,3 +1,17 @@
+## v4.13.1
+Hot fix release which fixes some display issues with the carousel and calendar on the index page
+
+* add hanging indent for context list items [ad52484b](https://github.com/Edirom/WeGA-WebApp/commit/ad52484b112a0927179c928d46af7a1f29e79662)
+* let white-space break in context links [aa485bb4](https://github.com/Edirom/WeGA-WebApp/commit/aa485bb4978705c5460d58661fff44f219d8f3d8)
+* right align calendar buttons [cba0532d](https://github.com/Edirom/WeGA-WebApp/commit/cba0532d0463516d49348cb893f9bcb5fc7c9be8)
+* add breadcrump exception for Ikonographie Sonderband [b2eda26a](https://github.com/Edirom/WeGA-WebApp/commit/b2eda26a26399e12b133f138f2ee32c9ce2d2770)
+* move calendar date restriction to point of rendering [6814ef77](https://github.com/Edirom/WeGA-WebApp/commit/6814ef7799956b355234c8ea404159f990231f67)
+* set date boundaries to index calendar [ebc0aef5](https://github.com/Edirom/WeGA-WebApp/commit/ebc0aef5c72a7b5c06737043b112598bd9a0fe77)
+* assign z-index to weekday rows [8498a3c1](https://github.com/Edirom/WeGA-WebApp/commit/8498a3c1a821c5519bbabdc7131905e76bfea9b7)
+* keep left tc-image on full display [8af7d8a6](https://github.com/Edirom/WeGA-WebApp/commit/8af7d8a6ba0eceb525fbd544050eb90cebedb69f)
+* fix spelling of Weber-Gesellschaft [9bd6a448](https://github.com/Edirom/WeGA-WebApp/commit/9bd6a44839192b3720cd2a997954d27fda6c6413)
+* switch to full GitHub urls [1c60cd6d](https://github.com/Edirom/WeGA-WebApp/commit/1c60cd6d7aeaa8c377d2b50fc37c1e1728906752)
+
 ## v4.13.0
 
 Main features:
