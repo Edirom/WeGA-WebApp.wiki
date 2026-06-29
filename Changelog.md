@@ -1,5 +1,6 @@
 ## v4.14.0
 
+Main features:
 * add xqsuite tests for biblio and wdt and integrate them into default tests [#588](https://github.com/Edirom/WeGA-WebApp/pull/588) 
 * set up webpack and create bundled wega.js file [#604](https://github.com/Edirom/WeGA-WebApp/pull/604)
 * update api index page [#646](https://github.com/Edirom/WeGA-WebApp/pull/646)
