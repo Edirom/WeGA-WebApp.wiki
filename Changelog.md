@@ -1,6 +1,10 @@
 ## v4.14.0
 
-* add xqsuite tests for biblio and wdt and integrate them into default tests #588
+* add xqsuite tests for biblio and wdt and integrate them into default tests [#588](https://github.com/Edirom/WeGA-WebApp/pull/588) 
+* set up webpack and create bundled wega.js file [#604](https://github.com/Edirom/WeGA-WebApp/pull/604)
+* update api index page [#646](https://github.com/Edirom/WeGA-WebApp/pull/646)
+* Update CMIF v2 export and add language information [#614](https://github.com/Edirom/WeGA-WebApp/pull/614)
+* process articles with multiple imprints in preview [#638](https://github.com/Edirom/WeGA-WebApp/pull/638)
 
 More changes:
 * Fix generic citation imprint separator [2b7e1fab9](https://github.com/Edirom/WeGA-WebApp/commit/2b7e1fab91681dc87c35bc1b3c4dae307defa0ce)
