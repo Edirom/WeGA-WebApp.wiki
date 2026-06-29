@@ -1,6 +1,6 @@
 ## v4.14.0
 
-* add xqsuite tests to default tests [33c765ff8](https://github.com/Edirom/WeGA-WebApp/commit/33c765ff81ffa7d84a1ac1dacb93d8e8470d6f0e)
+* add xqsuite tests for biblio and wdt and integrate them into default tests #588
 
 More changes:
 * Fix generic citation imprint separator [2b7e1fab9](https://github.com/Edirom/WeGA-WebApp/commit/2b7e1fab91681dc87c35bc1b3c4dae307defa0ce)
