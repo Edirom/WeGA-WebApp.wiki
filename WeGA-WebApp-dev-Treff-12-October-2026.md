@@ -4,6 +4,8 @@
 
 ### short term goals
 
+* status on feature requests (@riedde)
+
 
 ### mid term goals
 
