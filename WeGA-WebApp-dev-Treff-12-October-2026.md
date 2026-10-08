@@ -1,5 +1,3 @@
-# WeGA WebApp dev Treff 12 October 2026
-
 ## Participants
 
 ## Agenda
