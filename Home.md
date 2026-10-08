@@ -4,16 +4,15 @@ Its main purpose is to serve as documentation for the WeGA-WebApp but please fee
 
 Additionally, you are encouraged to make use of the _Issues_ section and file your bug reports and/or feature requests there. _Pull Requests_ are also highly appreciated.
 
-### TOC
+## Pages of Interest
 
-1. [[Installation]]
-	1. Configuring eXist
-	2. Configuring Digilib
-2. Usage
-	1. Prerequisites
-	2. Config files
-		* options.xml
-		* facets.xml
-		* menus.xml
-3. [[Changelog]]
+### WeGA dev Treff minutes
+
+* [[WeGA-WebApp-dev-Treff-12-October-2026]]
+
+
+### WeGA WebApp docs
+ 
+* [[Installation]]
+* [[Changelog]]
 
