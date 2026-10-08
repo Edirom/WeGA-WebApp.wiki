@@ -8,6 +8,7 @@
 * documentation
   * define a place for storing
   * talk about style, lang, ... (md, xqdoc, ...)
+* next f2f meeting at Paderborn/Detmold
 
 ### mid term goals
 
