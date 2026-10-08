@@ -5,7 +5,9 @@
 ### short term goals
 
 * status on feature requests (@riedde)
-
+* documentation
+  * define a place for storing
+  * talk about style, lang, ... (md, xqdoc, ...)
 
 ### mid term goals
 
