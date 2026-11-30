@@ -12,6 +12,7 @@ Steffen, Christian, Peter
 
 * [contributing docs and agents.md](https://github.com/Edirom/WeGA-WebApp/pull/775)
 * [add docs folder scaffold](https://github.com/Edirom/WeGA-WebApp/pull/776) 
+* [introduce timeline for var documents](https://github.com/Edirom/WeGA-WebApp/pull/799)
 
 ### Proposals by Dennis
 
