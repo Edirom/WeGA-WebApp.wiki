@@ -8,6 +8,7 @@ Additionally, you are encouraged to make use of the _Issues_ section and file yo
 
 ### WeGA dev Treff minutes
 
+* [[WeGA-WebApp-dev-Treff-30-November-2026]]
 * [[WeGA-WebApp-dev-Treff-12-October-2026]]
 
 
