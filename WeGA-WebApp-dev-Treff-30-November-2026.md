@@ -61,6 +61,8 @@ Steffen, Christian, Peter
 
 Ziel: SVN und Git sollen beide unterstützt werden --> https://github.com/Edirom/WeGA-WebApp/issues/808
 
+Frage: Soll das `@rev` Attribut aus der `subversionHistory.xml` etwas generischer benannt werden, z.B. `@vcsID`? 
+
 ### Next meeting
 
 
