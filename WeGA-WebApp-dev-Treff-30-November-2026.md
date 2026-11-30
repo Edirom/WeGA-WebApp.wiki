@@ -58,6 +58,8 @@ Steffen, Christian, Peter
 **Zu klären**
 - Lässt sich das tatsächlich vereinfachen, oder wird der Aufwand dadurch nur verlagert?
 
+--> wird durch das `wdt` Modul geleistet
+
 #### 4. Generalisieren der  `subversionHistory.xml`
 
 Ziel: SVN und Git sollen beide unterstützt werden --> https://github.com/Edirom/WeGA-WebApp/issues/808
