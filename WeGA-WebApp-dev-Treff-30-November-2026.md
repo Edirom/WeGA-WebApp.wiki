@@ -57,6 +57,10 @@ Steffen, Christian, Peter
 **Zu klären**
 - Lässt sich das tatsächlich vereinfachen, oder wird der Aufwand dadurch nur verlagert?
 
+#### 4. Generalisieren der  `subversionHistory.xml`
+
+Ziel: SVN und Git sollen beide unterstützt werden
+
 ### Next meeting
 
 
