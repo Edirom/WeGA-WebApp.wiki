@@ -6,7 +6,7 @@ Steffen, Christian, Peter
 
 ### Reports 
 
-* HenDI release 7.0.0 – congrats!
+* HenDI release 7.0.0 – congrats! Next HenDI release 7.1.0 scheduled for January; will not update data (maybe minor corrections) but update the WebApp to the latest WeGA-WebApp
 
 ### Update on PRs
 
