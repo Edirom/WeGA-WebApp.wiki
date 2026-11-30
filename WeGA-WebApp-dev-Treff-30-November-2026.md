@@ -42,6 +42,7 @@ Steffen, Christian, Peter
 **Nutzen**
 - Neue oder geänderte Icons erfordern keine Codeänderung mehr, nur eine Datei und einen Eintrag in der `options.xml`.
 
+--> https://github.com/Edirom/WeGA-WebApp/issues/809
 
 #### 3. Dokumenttypen zentral definieren
 
