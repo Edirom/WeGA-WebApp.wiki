@@ -1,3 +1,63 @@
+## v4.15.0
+
+### Main features
+
+* Introduce dedicated TEI source transcription rendering [6812aa636](https://github.com/Edirom/WeGA-WebApp/commit/6812aa63613a22587595cf4047d09df0a683b376)
+* Expand the source apparatus with manuscript hands and structured text constitution [#772](https://github.com/Edirom/WeGA-WebApp/pull/772), [#802](https://github.com/Edirom/WeGA-WebApp/pull/802)
+* Render additions and deletions that span TEI milestones [#798](https://github.com/Edirom/WeGA-WebApp/pull/798)
+* Add a timeline for `var` documents, including event images [#799](https://github.com/Edirom/WeGA-WebApp/pull/799), [#823](https://github.com/Edirom/WeGA-WebApp/pull/823)
+* Control facsimile visibility through publication settings [#801](https://github.com/Edirom/WeGA-WebApp/pull/801)
+* Make text popovers accessible by keyboard [#805](https://github.com/Edirom/WeGA-WebApp/pull/805)
+* Show manuscript creation dates in source previews [#796](https://github.com/Edirom/WeGA-WebApp/pull/796)
+* Add the Bartlitz 100 special volume [#795](https://github.com/Edirom/WeGA-WebApp/pull/795)
+
+### More changes
+
+* Fix IIIF manifest page numbering [92da07e1f](https://github.com/Edirom/WeGA-WebApp/commit/92da07e1f30f08065498667b985580e94f80b5a8)
+* Add titles and subjects to source linked data [d648a8fae](https://github.com/Edirom/WeGA-WebApp/commit/d648a8fae273053db5a9ec556045781290afa8ec)
+* Update WeGA-WebApp-Mirador to v0.7.0 [1861f21a5](https://github.com/Edirom/WeGA-WebApp/commit/1861f21a585ffab428c4426f500af457e2f85cb9)
+* Suppress empty provenance [8d92ab6a6](https://github.com/Edirom/WeGA-WebApp/commit/8d92ab6a6bf23ed9f4e0e78e62c87c1cc1248169)
+* Handle page breaks within words [b2a395b27](https://github.com/Edirom/WeGA-WebApp/commit/b2a395b2701e4e46b5c1db16bd1902dc670bcbeb)
+* Fix licenses [f6fdb1a5a](https://github.com/Edirom/WeGA-WebApp/commit/f6fdb1a5ab0c4e7d386cf21e656611dc1dd2ea24)
+* Update `charDecl.xml` to v2.0.0 [dd914c2d5](https://github.com/Edirom/WeGA-WebApp/commit/dd914c2d5c3bd8647861e7feb6fdf206aeb34167)
+* Align the last line of justified text to the left [3b41d17d3](https://github.com/Edirom/WeGA-WebApp/commit/3b41d17d30acbc1088b8c2e56594f3815a47000c)
+* Fix path handling when calculating the last database update time [6338f6b7e](https://github.com/Edirom/WeGA-WebApp/commit/6338f6b7e6fa54682157ee7cd17030d4f93105b8)
+* Add images to timeline events [898b822c5](https://github.com/Edirom/WeGA-WebApp/commit/898b822c50e4510259641dbf6ee13628824b5449)
+* Add support for BC dates in the timeline [f2f14ca15](https://github.com/Edirom/WeGA-WebApp/commit/f2f14ca15f539ad36e6814c35c91c1fb18bb615e)
+* Add further displacement descriptions [fd347b10e](https://github.com/Edirom/WeGA-WebApp/commit/fd347b10ed1cad572dbe65b6351df4bf624012cc)
+* Remove the fallback author hand [09178faa3](https://github.com/Edirom/WeGA-WebApp/commit/09178faa38c4533537fc20c52fa94bd8d06f71d1)
+* Prevent dismissed previews from reopening [5b28c06f4](https://github.com/Edirom/WeGA-WebApp/commit/5b28c06f4c707a52126c3d8ebd5fad05b272bce8)
+* Close popovers with Escape [8ed7c8cbd](https://github.com/Edirom/WeGA-WebApp/commit/8ed7c8cbd4178ab1cb16a3813729818b9a3abb3a)
+* Add keyboard focus for HTML popover anchors [cbec83799](https://github.com/Edirom/WeGA-WebApp/commit/cbec8379989eb07eabff5f37e0009925d99fee0a)
+* Toggle facsimile visibility by `@publication` [d62dec2c8](https://github.com/Edirom/WeGA-WebApp/commit/d62dec2c8614a8487695368458cb020acd780e18)
+* Add a fallback date description for creation dates encoded only in attributes [145b592f6](https://github.com/Edirom/WeGA-WebApp/commit/145b592f6bc08c456c81688457a710cecca9079a)
+* Allow facsimiles by document ID [4f97004cd](https://github.com/Edirom/WeGA-WebApp/commit/4f97004cd1079cabe1aefa2e335fc849b187cf29)
+* Implement the timeline [3158764e4](https://github.com/Edirom/WeGA-WebApp/commit/3158764e40e51541c880905733f0dbc9dc5c6e2b)
+* Add popovers for `addSpan` and `delSpan` [8521eb3c2](https://github.com/Edirom/WeGA-WebApp/commit/8521eb3c2cde35e590e409454d8e6a2c521bd78c)
+* Add icons for `addSpan` and `delSpan` [54b4eebcd](https://github.com/Edirom/WeGA-WebApp/commit/54b4eebcd45b1cfd6a92c0e43871f0a1322ce9f7)
+* Add breadcrumbs and a URL for the Bartlitz 100 special volume [00d0ed238](https://github.com/Edirom/WeGA-WebApp/commit/00d0ed2387bcfbfbd1aca65c06c454b43555517c)
+* Link from previews to source documents [911b2dfe3](https://github.com/Edirom/WeGA-WebApp/commit/911b2dfe32dd26a31c3bcf0ab20cc8392bedef4b)
+* Process `tei:rs` elements in the correspondence widget [9fdd35c34](https://github.com/Edirom/WeGA-WebApp/commit/9fdd35c34d57d78d61c7b8ab790a708104a45313)
+* Split text constitution into documentary and editorial sections [7a42a5b54](https://github.com/Edirom/WeGA-WebApp/commit/7a42a5b548b48693102f393355b85e137f8e9d35)
+* Display source hands in the apparatus tab [5b96eeeb2](https://github.com/Edirom/WeGA-WebApp/commit/5b96eeeb20af385c3e7e069be45bd54d94e92664)
+* Add a speaking URL for Weber iconography [cf574f09e](https://github.com/Edirom/WeGA-WebApp/commit/cf574f09efde604cca512054a39b9b4e5a16bd91)
+* Add a nested source table of contents [a8187d137](https://github.com/Edirom/WeGA-WebApp/commit/a8187d137c94aeeb1b217c3fc8578569f678de8a)
+* Add a special volume for the *Euryanthe* libretti [2f09b9550](https://github.com/Edirom/WeGA-WebApp/commit/2f09b95501509923b048b8f70d0c854d60f5a3b3)
+* Prevent multiple popovers on the same anchor [c8fbe38ee](https://github.com/Edirom/WeGA-WebApp/commit/c8fbe38ee3d38aca6a86b84847a77403e0852a41)
+* Fix preview popover positioning for links that wrap across lines [08f5ae405](https://github.com/Edirom/WeGA-WebApp/commit/08f5ae40513771ba7615889e540f49a0bd85a007)
+* Render converted substitutions in the apparatus [caad47998](https://github.com/Edirom/WeGA-WebApp/commit/caad4799853a9892868c65eb3e2cebff356108e3)
+* Show related works in the source apparatus [c2a65cd6c](https://github.com/Edirom/WeGA-WebApp/commit/c2a65cd6c123cb07fb83a69942b6bcbe0845f1a1)
+* Improve the responsive layout of source pages [8a6b575bb](https://github.com/Edirom/WeGA-WebApp/commit/8a6b575bbaf28fc4507933c6d246568539eccca5)
+* Render source front matter [d987507f4](https://github.com/Edirom/WeGA-WebApp/commit/d987507f471b16d13bcab0e92ace9ad3e3d80f50)
+* Render speeches in sources [f479ef094](https://github.com/Edirom/WeGA-WebApp/commit/f479ef094a504a4ae00994022da2a22019081237)
+* Render page breaks in sources [6243a9659](https://github.com/Edirom/WeGA-WebApp/commit/6243a96596cc6d05aad6d126a85170c5e01830f0)
+* Add a dedicated TEI source transformation [6812aa636](https://github.com/Edirom/WeGA-WebApp/commit/6812aa63613a22587595cf4047d09df0a683b376)
+* Fix jumping apparatus navigation [0d955608f](https://github.com/Edirom/WeGA-WebApp/commit/0d955608f8b3a83aad61989286f97eac2074315f)
+* Set the minimum Node.js version to 24 [a579562ef](https://github.com/Edirom/WeGA-WebApp/commit/a579562efd8d99205d82619a48006bf4a3668ea2)
+* Add a musical symbols fallback font for previews [a721660fa](https://github.com/Edirom/WeGA-WebApp/commit/a721660fa4e33dbbec363fc31a4fae6155f9b546)
+* Fix citations for journals without a corresponding article [b6ccb75fb](https://github.com/Edirom/WeGA-WebApp/commit/b6ccb75fbd5de08dc6021d67e2680643953a3169)
+* Create Wikipedia image links with HTTPS [c56f4f9ce](https://github.com/Edirom/WeGA-WebApp/commit/c56f4f9ceb64e9bddba93c11f2e18c5c30b979ed)
+
 ## v4.14.0
 
 Main features:
